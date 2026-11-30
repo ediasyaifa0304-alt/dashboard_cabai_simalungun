@@ -21,7 +21,7 @@ from reportlab.platypus import (
 
 st.set_page_config(
     page_title="Dashboard Cabai Simalungun",
-    page_icon="🌶️",
+    page_icon="",
     layout="wide"
 )
 st.markdown(
