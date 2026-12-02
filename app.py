@@ -462,6 +462,38 @@ section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {tr
 [data-testid="stMain"] hr, .main hr {border-color:#CDB29E !important;}
 .ag-hero {box-shadow: 0 14px 32px rgba(79, 33, 32, .19) !important;}
 
+
+/* Readability refinement: stronger contrast on the warm backdrop. */
+.stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] * {
+    color: #392820 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #392820 !important;
+}
+.stApp [data-testid="stCaptionContainer"] p {
+    font-size: 0.94rem !important;
+    font-weight: 500 !important;
+    line-height: 1.75 !important;
+}
+/* Keep captions inside the dark maroon sidebar light and readable. */
+.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {
+    color: #FBEDE3 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #FBEDE3 !important;
+}
+.stApp [data-testid="stMetricLabel"],
+.stApp [data-testid="stMetricLabel"] p {
+    color: #49332B !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+.stApp [data-testid="stMetricValue"] { color: #542C2D !important; }
+.stApp [data-testid="stExpander"] summary p {
+    color: #392820 !important;
+    font-weight: 600 !important;
+}
+
 </style>
     """,
     unsafe_allow_html=True
