@@ -21,7 +21,7 @@ from reportlab.platypus import (
 
 st.set_page_config(
     page_title="Dashboard Cabai Simalungun",
-    page_icon="",
+    page_icon="🌶️",
     layout="wide"
 )
 st.markdown(
@@ -202,7 +202,6 @@ section[data-testid="stSidebar"]
 }
 
 [data-testid="stMetricDelta"] {
-    color: #2E7D32 !important;
     font-weight: 700 !important;
 }
     /* =========================================
@@ -374,6 +373,44 @@ section[data-testid="stSidebar"] .stButton > button p,
 section[data-testid="stSidebar"] .stButton > button span {
     color: #651414 !important;
 }
+
+/* Executive dashboard: refined surfaces and restrained motion */
+.stApp {background:#f6f7f5 !important;}
+.block-container {max-width:1440px; padding-top:2.1rem; padding-bottom:3rem;}
+section[data-testid="stSidebar"] {background:linear-gradient(165deg,#32191b,#591e25 70%,#70272c) !important;}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a {font-size:13px; transition:background .2s,transform .2s;}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {transform:translateX(3px);}
+.ag-hero {position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:292px; padding:36px 42px; border-radius:22px; background:linear-gradient(115deg,#421b22 0%,#801f29 62%,#b33435 100%); box-shadow:0 12px 30px #50212a20; animation:ag-enter .65s ease both;}
+.ag-hero:before {content:''; position:absolute; inset:0; z-index:-1; background:radial-gradient(ellipse at 85% 22%,#ffffff17,transparent 55%);}
+.ag-copy {flex:1; min-width:0; z-index:2;}
+.ag-kicker {display:flex; align-items:center; gap:9px; color:#f7d8c7; font-size:11px; font-weight:750; letter-spacing:1.8px;}
+.ag-kicker span {width:7px;height:7px;border-radius:50%;background:#c4dca1;box-shadow:0 0 0 4px #c4dca126;}
+.ag-hero h1 {color:#fff !important; font-size:clamp(28px,3.1vw,48px) !important; font-weight:800 !important; line-height:1.1; margin:17px 0 8px; letter-spacing:-1.5px; padding:0;}
+.ag-hero h2 {color:#f3dbd5 !important; font-size:clamp(18px,2vw,24px) !important; font-weight:500 !important; margin:0; padding:0;}
+.ag-hero p {color:#f4dfdb !important; font-size:14px; line-height:1.65; max-width:530px; margin:16px 0 20px;}
+.ag-period {display:inline-flex;align-items:center;gap:13px;border:1px solid #ffffff38;background:#ffffff12;border-radius:8px;padding:9px 12px;color:#f5ddd4;font-size:10px;letter-spacing:1px;}
+.ag-period strong {color:white !important;font-size:13px;letter-spacing:.2px;}
+.ag-art {position:relative; width:250px; height:230px; flex:none;display:grid;place-items:center;}
+.ag-glass {width:178px;height:178px;border-radius:35px;background:linear-gradient(145deg,#ffffff25,#ffffff08);border:1px solid #ffffff38;box-shadow:0 20px 35px #300b2038,inset 0 1px 0 #ffffff25;display:grid;place-items:center;transform:rotate(-7deg);}
+.ag-pepper {width:162px;height:162px;overflow:visible;filter:drop-shadow(0 13px 9px #300b2055);animation:ag-float 4.8s ease-in-out infinite;}
+.ag-orbit {position:absolute;width:242px;height:242px;border:1px solid #ffffff20;border-radius:50%;}
+.ag-orbit-2 {width:310px;height:310px;border-style:dashed;animation:ag-spin 45s linear infinite;}
+.ag-dot {position:absolute;width:7px;height:7px;border-radius:50%;background:#d5e5aa;box-shadow:0 0 15px #d5e5aa;animation:ag-pulse 3s ease-in-out infinite;}
+.ag-dot-one {top:22px;right:40px;}.ag-dot-two {bottom:36px;left:14px;animation-delay:1.4s;}
+.ag-art-label {position:absolute;bottom:-2px;color:#f4d3cb;font-size:9px;letter-spacing:2px;}
+[data-testid="stMetric"] {border:1px solid #e5e8e3 !important;border-left:3px solid #a6323a !important;border-radius:14px !important;padding:19px 18px !important;min-height:125px;box-shadow:0 4px 15px #25352a09 !important;animation:ag-enter .55s ease both;}
+[data-testid="stMetricValue"] {color:#48252a !important;font-size:clamp(19px,2.25vw,29px) !important;}
+[data-testid="stPlotlyChart"] {border:1px solid #e5e8e3 !important;border-radius:14px !important;box-shadow:0 4px 15px #25352a08 !important;transition:box-shadow .25s;}
+[data-testid="stPlotlyChart"]:hover {box-shadow:0 8px 24px #25352a12 !important;}
+[data-testid="stHeading"] h2 {font-size:1.45rem;letter-spacing:-.45px;color:#48252a !important;}
+@keyframes ag-enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ag-float {0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(-10px) rotate(10deg)}}
+@keyframes ag-spin {to{transform:rotate(360deg)}}
+@keyframes ag-pulse {0%,100%{opacity:.45}50%{opacity:1}}
+@media(max-width:720px){.ag-hero{padding:25px;min-height:0;gap:12px}.ag-art{width:120px;height:145px}.ag-glass{width:105px;height:105px;border-radius:22px}.ag-pepper{width:97px;height:97px}.ag-orbit{width:140px;height:140px}.ag-orbit-2{width:180px;height:180px}.ag-art-label{display:none}.ag-kicker{font-size:9px;letter-spacing:.8px}}
+@media(max-width:460px){.ag-hero{flex-direction:column;align-items:flex-start}.ag-art{align-self:center;height:120px}.ag-hero h1{font-size:28px !important}}
+@media(prefers-reduced-motion:reduce){.ag-hero,.ag-pepper,.ag-orbit,.ag-dot,[data-testid="stMetric"]{animation:none !important;transition:none !important;}}
+
     </style>
     """,
     unsafe_allow_html=True
@@ -457,203 +494,36 @@ st.sidebar.divider()
 # HERO SECTION - PREMIUM DASHBOARD
 # =========================================
 
-st.components.v1.html(
+st.markdown(
     """
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
-<style>
-* {
-    box-sizing: border-box;
-}
-
-html, body {
-    margin: 0;
-    padding: 0;
-    background: transparent;
-    font-family: Arial, sans-serif;
-}
-
-.hero {
-    position: relative;
-    overflow: hidden;
-    min-height: 310px;
-    padding: 36px 42px;
-    border-radius: 23px;
-    
-background: linear-gradient(
-    120deg,
-    #6F1515 0%,
-    #991B1B 55%,
-    #C62828 100%
-);
-
-box-shadow: 0 12px 30px
-    rgba(142, 27, 27, 0.18);
-
-border: 1px solid rgba(255,255,255,0.16);
-
-}
-
-.hero-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-    position: relative;
-    z-index: 2;
-}
-
-.hero-copy {
-    flex: 1;
-    min-width: 0;
-}
-
-.eyebrow {
-    display: inline-block;
-    background: rgba(255,255,255,0.14);
-    color: #E4F4E8;
-    padding: 9px 15px;
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.4px;
-}
-
-.hero h1 {
-    color: #FFFFFF;
-    font-size: clamp(27px, 3.4vw, 43px);
-    font-weight: 800;
-    line-height: 1.2;
-    margin: 22px 0 12px;
-}
-
-.hero h2 {
-    color: #E5F3E9;
-    font-size: 21px;
-    font-weight: 600;
-    margin: 0 0 14px;
-}
-
-.hero-description {
-    color: #D5E9DB;
-    font-size: 15px;
-    line-height: 1.8;
-    max-width: 680px;
-}
-
-.period {
-    display: inline-block;
-    margin-top: 22px;
-    padding: 10px 17px;
-    border-radius: 9px;
-    background: #E6F3E9;
-    color: #17452D;
-    font-size: 13px;
-    font-weight: 750;
-}
-
-.hero-icon {
-    width: 145px;
-    height: 145px;
-    flex-shrink: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.22);
-    border-radius: 30px;
-    font-size: 82px;
-}
-
-.circle {
-    position: absolute;
-    border: 1px solid rgba(255,255,255,0.10);
-    border-radius: 50%;
-}
-
-.circle-one {
-    width: 250px;
-    height: 250px;
-    right: -80px;
-    bottom: -145px;
-}
-
-.circle-two {
-    width: 160px;
-    height: 160px;
-    right: 90px;
-    top: -115px;
-}
-
-@media(max-width:650px) {
-    .hero {
-        padding: 27px 23px;
-        min-height: 290px;
-    }
-
-    .hero-icon {
-        display: none;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-    .hero h2 {
-        font-size: 18px;
-    }
-}
-</style>
-</head>
-
-<body>
-<div class="hero">
-
-    <div class="hero-content">
-
-        <div class="hero-copy">
-
-            <div class="eyebrow">
-                PUSAT INFORMASI PERTANIAN
-            </div>
-
-            <h1>
-                DASHBOARD PRODUKSI CABAI
-            </h1>
-
-            <h2>
-                Kabupaten Simalungun
-            </h2>
-
-            <div class="hero-description">
-                Platform informasi dan analisis data produksi,
-                luas panen, serta produktivitas cabai
-                untuk periode 2021–2025.
-            </div>
-
-            <div class="period">
-                📊 PERIODE DATA 2021 - 2025
-            </div>
-
-        </div>
-
-        <div class="hero-icon">
-            🌶️
-        </div>
-
+<div class="ag-hero">
+  <div class="ag-copy">
+    <div class="ag-kicker"><span></span> PUSAT INFORMASI PERTANIAN</div>
+    <h1>Dashboard Produksi Cabai</h1>
+    <h2>Kabupaten Simalungun</h2>
+    <p>Analisis produksi, luas panen, dan produktivitas cabai dalam satu dashboard interaktif.</p>
+    <div class="ag-period">PERIODE DATA <strong>2021–2025</strong></div>
+  </div>
+  <div class="ag-art" aria-hidden="true">
+    <div class="ag-orbit"></div><div class="ag-orbit ag-orbit-2"></div>
+    <div class="ag-glass">
+      <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" class="ag-pepper">
+        <defs>
+          <linearGradient id="pepperRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8266"/><stop offset=".4" stop-color="#ed4037"/><stop offset="1" stop-color="#8d101f"/></linearGradient>
+          <linearGradient id="pepperGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b4d785"/><stop offset="1" stop-color="#38774a"/></linearGradient>
+        </defs>
+        <path d="M145 55 C177 61 183 90 164 126 C143 169 91 193 38 179 C27 176 28 171 42 168 C90 156 108 124 111 91 C113 68 126 55 145 55Z" fill="url(#pepperRed)" stroke="#ff8c78" stroke-opacity=".55" stroke-width="1.5"/>
+        <path d="M126 74 C120 119 101 151 62 168" fill="none" stroke="#ffc0a5" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+        <path d="M119 67 C113 51 129 43 144 47 C151 39 168 45 171 56 C180 62 176 76 164 76 C151 69 141 83 130 73Z" fill="url(#pepperGreen)"/>
+        <path d="M145 51 C144 37 151 24 164 20" fill="none" stroke="#a8cd76" stroke-width="10" stroke-linecap="round"/>
+      </svg>
     </div>
-
-    <div class="circle circle-one"></div>
-    <div class="circle circle-two"></div>
-
+    <div class="ag-dot ag-dot-one"></div><div class="ag-dot ag-dot-two"></div>
+    <div class="ag-art-label">HORTIKULTURA / CABAI</div>
+  </div>
 </div>
-</body>
-</html>
     """,
-    height=340,
-    scrolling=False
+    unsafe_allow_html=True
 )
 
 # KONEKSI DATABASE NEON
@@ -732,6 +602,7 @@ produktivitas = (
 
 st.divider()
 
+st.markdown('<div id="ringkasan-dashboard"></div>', unsafe_allow_html=True)
 st.header("Ringkasan Data")
 
 st.caption(
@@ -843,11 +714,11 @@ fig1 = px.line(
     },
 
     color_discrete_sequence=[
-        "#176B4D",
-        "#3D9970",
-        "#E0B04C",
-        "#4E79A7",
-        "#9B6B9E"
+        "#28664f",
+        "#b44446",
+        "#c38b34",
+        "#426d9c",
+        "#806298"
     ],
 
     labels={
@@ -934,13 +805,14 @@ st.plotly_chart(
     fig1,
     use_container_width=True,
     config={
-        "displayModeBar": True,
+        
         "displaylogo": False,
         "responsive": True
     }
 )
 
 # GRAFIK PRODUKSI TAHUNAN
+st.markdown('<div id="perbandingan-tahunan"></div>', unsafe_allow_html=True)
 st.header("Perbandingan Produksi Tahunan")
 
 tahunan = (
@@ -966,11 +838,11 @@ fig2 = px.bar(
     text="produksi_ton",
 
     color_discrete_map={
-        "2021": "#176B4D",
-        "2022": "#3D9970",
-        "2023": "#E0B04C",
-        "2024": "#4E79A7",
-        "2025": "#9B6B9E"
+        "2021": "#28664f",
+        "2022": "#b44446",
+        "2023": "#c38b34",
+        "2024": "#426d9c",
+        "2025": "#806298"
     },
 
     labels={
@@ -1048,14 +920,14 @@ st.plotly_chart(
     fig2,
     use_container_width=True,
     config={
-        "displayModeBar": True,
+        
         "displaylogo": False,
         "responsive": True
     }
 )
 
 st.markdown(
-    '<div id="kontribusi-komoditas"></div>',
+    '<div id="produksi-komoditas"></div>',
     unsafe_allow_html=True
 )
 # GRAFIK KOMODITAS
@@ -1180,14 +1052,14 @@ st.plotly_chart(
     fig3,
     use_container_width=True,
     config={
-        "displayModeBar": True,
+        
         "displaylogo": False,
         "responsive": True
     }
 )
 
 st.markdown(
-    '<div id="produktivitas-lahan"></div>',
+    '<div id="luas-panen"></div>',
     unsafe_allow_html=True
 )
 # GRAFIK LUAS PANEN
@@ -1222,11 +1094,11 @@ fig4 = px.line(
     },
 
     color_discrete_sequence=[
-        "#176B4D",
-        "#3D9970",
-        "#E0B04C",
-        "#4E79A7",
-        "#9B6B9E"
+        "#28664f",
+        "#b44446",
+        "#c38b34",
+        "#426d9c",
+        "#806298"
     ],
 
     labels={
@@ -1316,7 +1188,7 @@ st.plotly_chart(
     fig4,
     use_container_width=True,
     config={
-        "displayModeBar": True,
+        
         "displaylogo": False,
         "responsive": True
     }
@@ -1434,7 +1306,7 @@ with st.expander("Sumber Data dan Metodologi Pengolahan"):
     data observasi resmi.
     """)
 st.markdown(
-    '<div id="analisis-tren-komoditas"></div>',
+    '<div id="analisis-otomatis"></div>',
     unsafe_allow_html=True
 )
 st.divider()
@@ -1588,6 +1460,7 @@ with st.container(border=True):
             )
 
 st.divider()
+st.markdown('<div id="analisis-tren-komoditas"></div>', unsafe_allow_html=True)
 st.header("Analisis Tren dan Insight Komoditas")
 
 if data.empty:
@@ -1771,7 +1644,7 @@ else:
                     fig_tren,
                     use_container_width=True,
                     config={
-                        "displayModeBar": True,
+                        
                         "displaylogo": False,
                         "responsive": True
                     }
@@ -2039,7 +1912,7 @@ else:
             fig_produktivitas,
             use_container_width=True,
             config={
-                "displayModeBar": True,
+                
                 "displaylogo": False,
                 "responsive": True
             }
@@ -2139,6 +2012,7 @@ else:
 
 st.divider()
 
+st.markdown('<div id="kontribusi-komoditas"></div>', unsafe_allow_html=True)
 st.header("Analisis Kontribusi Produksi Komoditas")
 
 if data.empty:
@@ -2293,7 +2167,7 @@ else:
             fig_kontribusi,
             use_container_width=True,
             config={
-                "displayModeBar": True,
+                
                 "displaylogo": False,
                 "responsive": True
             }
@@ -2460,6 +2334,7 @@ else:
 
 st.divider()
 
+st.markdown('<div id="produktivitas-lahan"></div>', unsafe_allow_html=True)
 st.header("Analisis Produktivitas dan Efisiensi Luas Panen")
 
 if data.empty:
@@ -2690,7 +2565,7 @@ else:
             fig_lahan,
             use_container_width=True,
             config={
-                "displayModeBar": True,
+                
                 "displaylogo": False,
                 "responsive": True
             }
@@ -2923,7 +2798,7 @@ else:
                 fig_tahunan_lahan,
                 use_container_width=True,
                 config={
-                    "displayModeBar": True,
+                    
                     "displaylogo": False,
                     "responsive": True
                 }
