@@ -41,8 +41,8 @@ st.markdown(
 
 
 .stApp {
-    background: #F4F1EC !important;
-    color: #263238 !important;
+    background: #DCE5D9 !important;
+    color: #24352D !important;
 }
 
 
@@ -66,28 +66,28 @@ st.markdown(
 .main label,
 .main [data-testid="stMarkdownContainer"],
 .main [data-testid="stCaptionContainer"] {
-    color: #263238 !important;
+    color: #24352D !important;
 }
 
 .main h1 {
-    color: #7A1C1C !important;
+    color: #18352D !important;
     font-weight: 800 !important;
     letter-spacing: -0.8px;
 }
 
 .main h2,
 .main h3 {
-    color: #8E1B1B !important;
+    color: #365747 !important;
     font-weight: 800 !important;
 }
 
 .main strong,
 .main b {
-    color: #651414 !important;
+    color: #18352D !important;
 }
 
 .main a {
-    color: #C62828 !important;
+    color: #B94B40 !important;
 }
 
  
@@ -98,11 +98,11 @@ st.markdown(
 section[data-testid="stSidebar"] {
     background: linear-gradient(
         180deg,
-        #651414 0%,
-        #8E1B1B 100%
+        #18352D 0%,
+        #365747 100%
     ) !important;
 
-    border-right: 1px solid #5A1010;
+    border-right: 1px solid #18352D;
 }
 
 section[data-testid="stSidebar"] > div {
@@ -119,7 +119,7 @@ section[data-testid="stSidebar"] p {
 
 section[data-testid="stSidebar"]
 [data-testid="stCaptionContainer"] {
-    color: #F2DADA !important;
+    color: #DBE8DB !important;
 }
 
 section[data-testid="stSidebar"]
@@ -131,30 +131,30 @@ section[data-testid="stSidebar"]
 section[data-testid="stSidebar"]
 [data-baseweb="select"] > div {
     background: #FFFFFF !important;
-    border: 1px solid #E8D2D2 !important;
+    border: 1px solid #C6D7C8 !important;
     border-radius: 9px;
 }
 
 section[data-testid="stSidebar"]
 [data-baseweb="select"] input {
-    color: #3B2222 !important;
+    color: #24352D !important;
 }
 
 section[data-testid="stSidebar"]
 [data-baseweb="tag"] {
-    background: #FCE8E6 !important;
+    background: #E4EDE1 !important;
 }
 
 section[data-testid="stSidebar"]
 [data-baseweb="tag"] span {
-    color: #8E1B1B !important;
+    color: #365747 !important;
 }
 
 section[data-testid="stSidebar"]
 .stButton > button {
     background: #FFFFFF !important;
-    color: #8E1B1B !important;
-    border: 1px solid #E8D2D2;
+    color: #365747 !important;
+    border: 1px solid #C6D7C8;
     font-weight: 700;
 }
 
@@ -166,8 +166,8 @@ section[data-testid="stSidebar"]
 [data-testid="stMetric"] {
     background: #FFFFFF !important;
 
-    border: 1px solid #E7D9D5 !important;
-    border-left: 5px solid #C62828 !important;
+    border: 1px solid #C4D2C2 !important;
+    border-left: 5px solid #B94B40 !important;
 
     border-radius: 18px !important;
     padding: 24px 22px !important;
@@ -181,21 +181,21 @@ section[data-testid="stSidebar"]
 
 [data-testid="stMetric"]:hover {
     transform: translateY(-4px);
-    border-color: #D88B83 !important;
+    border-color: #77927D !important;
 
     box-shadow: 0 12px 26px
         rgba(100, 25, 25, 0.13) !important;
 }
 
 [data-testid="stMetricLabel"] {
-    color: #667085 !important;
+    color: #43594A !important;
     font-size: 13px !important;
     font-weight: 750 !important;
     letter-spacing: 0.4px;
 }
 
 [data-testid="stMetricValue"] {
-    color: #8E1B1B !important;
+    color: #365747 !important;
     font-size: 30px !important;
     font-weight: 850 !important;
     letter-spacing: -0.5px;
@@ -211,11 +211,11 @@ section[data-testid="stSidebar"]
 
 .stButton > button,
 .stDownloadButton > button {
-    background: #8E1B1B !important;
+    background: #365747 !important;
     color: #FFFFFF !important;
 
     border-radius: 11px;
-    border: 1px solid #8E1B1B;
+    border: 1px solid #365747;
     font-weight: 700;
     min-height: 43px;
 
@@ -224,8 +224,8 @@ section[data-testid="stSidebar"]
 
 .stButton > button:hover,
 .stDownloadButton > button:hover {
-    background: #C62828 !important;
-    border-color: #C62828 !important;
+    background: #B94B40 !important;
+    border-color: #B94B40 !important;
     color: #FFFFFF !important;
 }
     
@@ -235,19 +235,19 @@ section[data-testid="stSidebar"]
 
 .stTabs [data-baseweb="tab-list"] {
     gap: 8px;
-    border-bottom: 1px solid #E7D9D5;
+    border-bottom: 1px solid #C4D2C2;
 }
 
 .stTabs [data-baseweb="tab"] {
-    background: #F5E8E5;
-    color: #7A1C1C !important;
+    background: #E5EBE1;
+    color: #18352D !important;
     border-radius: 10px 10px 0 0;
     padding: 11px 17px;
     font-weight: 700;
 }
 
 .stTabs [aria-selected="true"] {
-    background: #8E1B1B !important;
+    background: #365747 !important;
     color: #FFFFFF !important;
 }
 
@@ -259,7 +259,7 @@ section[data-testid="stSidebar"]
 
 div[data-testid="stPlotlyChart"] {
     background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
+    border: 1px solid #C4D2C2;
     border-radius: 17px;
     padding: 12px;
     box-shadow: 0 4px 15px
@@ -270,7 +270,7 @@ div[data-testid="stPlotlyChart"] {
 
 div[data-testid="stDataFrame"] {
     background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
+    border: 1px solid #C4D2C2;
     border-radius: 13px;
     overflow: hidden;
 }
@@ -279,14 +279,14 @@ div[data-testid="stDataFrame"] {
 
 div[data-testid="stExpander"] {
     background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
+    border: 1px solid #C4D2C2;
     border-radius: 13px;
 }
 
 /* 10. PEMBATAS */
 
 hr {
-    border-color: #D9CBC6;
+    border-color: #A9BBAA;
     margin-top: 1.5rem;
     margin-bottom: 1.5rem;
 }
@@ -364,45 +364,45 @@ section[data-testid="stSidebar"]
 
 section[data-testid="stSidebar"] .stButton > button {
     background: #FFFFFF !important;
-    color: #651414 !important;
-    border: 1px solid #E7B8B8 !important;
+    color: #18352D !important;
+    border: 1px solid #C6D7C8 !important;
     font-weight: 800 !important;
 }
 
 section[data-testid="stSidebar"] .stButton > button p,
 section[data-testid="stSidebar"] .stButton > button span {
-    color: #651414 !important;
+    color: #18352D !important;
 }
 
 /* Executive dashboard: refined surfaces and restrained motion */
-.stApp {background:#f6f7f5 !important;}
+.stApp {background:#DCE5D9 !important;}
 .block-container {max-width:1440px; padding-top:2.1rem; padding-bottom:3rem;}
-section[data-testid="stSidebar"] {background:linear-gradient(165deg,#32191b,#591e25 70%,#70272c) !important;}
+section[data-testid="stSidebar"] {background:linear-gradient(165deg,#142D26,#213E33 70%,#365747) !important;}
 section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a {font-size:13px; transition:background .2s,transform .2s;}
 section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {transform:translateX(3px);}
-.ag-hero {position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:292px; padding:36px 42px; border-radius:22px; background:linear-gradient(115deg,#421b22 0%,#801f29 62%,#b33435 100%); box-shadow:0 12px 30px #50212a20; animation:ag-enter .65s ease both;}
+.ag-hero {position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:292px; padding:36px 42px; border-radius:22px; background:linear-gradient(115deg,#18352D 0%,#294B3C 62%,#486B51 100%); box-shadow:0 12px 30px #18352D20; animation:ag-enter .65s ease both;}
 .ag-hero:before {content:''; position:absolute; inset:0; z-index:-1; background:radial-gradient(ellipse at 85% 22%,#ffffff17,transparent 55%);}
 .ag-copy {flex:1; min-width:0; z-index:2;}
-.ag-kicker {display:flex; align-items:center; gap:9px; color:#f7d8c7; font-size:11px; font-weight:750; letter-spacing:1.8px;}
+.ag-kicker {display:flex; align-items:center; gap:9px; color:#E9D7B1; font-size:11px; font-weight:750; letter-spacing:1.8px;}
 .ag-kicker span {width:7px;height:7px;border-radius:50%;background:#c4dca1;box-shadow:0 0 0 4px #c4dca126;}
 .ag-hero h1 {color:#fff !important; font-size:clamp(28px,3.1vw,48px) !important; font-weight:800 !important; line-height:1.1; margin:17px 0 8px; letter-spacing:-1.5px; padding:0;}
-.ag-hero h2 {color:#f3dbd5 !important; font-size:clamp(18px,2vw,24px) !important; font-weight:500 !important; margin:0; padding:0;}
-.ag-hero p {color:#f4dfdb !important; font-size:14px; line-height:1.65; max-width:530px; margin:16px 0 20px;}
-.ag-period {display:inline-flex;align-items:center;gap:13px;border:1px solid #ffffff38;background:#ffffff12;border-radius:8px;padding:9px 12px;color:#f5ddd4;font-size:10px;letter-spacing:1px;}
+.ag-hero h2 {color:#E0EDDC !important; font-size:clamp(18px,2vw,24px) !important; font-weight:500 !important; margin:0; padding:0;}
+.ag-hero p {color:#E3ECE1 !important; font-size:14px; line-height:1.65; max-width:530px; margin:16px 0 20px;}
+.ag-period {display:inline-flex;align-items:center;gap:13px;border:1px solid #ffffff38;background:#ffffff12;border-radius:8px;padding:9px 12px;color:#E9E7D4;font-size:10px;letter-spacing:1px;}
 .ag-period strong {color:white !important;font-size:13px;letter-spacing:.2px;}
 .ag-art {position:relative; width:250px; height:230px; flex:none;display:grid;place-items:center;}
-.ag-glass {width:178px;height:178px;border-radius:35px;background:linear-gradient(145deg,#ffffff25,#ffffff08);border:1px solid #ffffff38;box-shadow:0 20px 35px #300b2038,inset 0 1px 0 #ffffff25;display:grid;place-items:center;transform:rotate(-7deg);}
-.ag-pepper {width:162px;height:162px;overflow:visible;filter:drop-shadow(0 13px 9px #300b2055);animation:ag-float 4.8s ease-in-out infinite;}
+.ag-glass {width:178px;height:178px;border-radius:35px;background:linear-gradient(145deg,#ffffff25,#ffffff08);border:1px solid #ffffff38;box-shadow:0 20px 35px #122C2438,inset 0 1px 0 #ffffff25;display:grid;place-items:center;transform:rotate(-7deg);}
+.ag-pepper {width:162px;height:162px;overflow:visible;filter:drop-shadow(0 13px 9px #122C2455);animation:ag-float 4.8s ease-in-out infinite;}
 .ag-orbit {position:absolute;width:242px;height:242px;border:1px solid #ffffff20;border-radius:50%;}
 .ag-orbit-2 {width:310px;height:310px;border-style:dashed;animation:ag-spin 45s linear infinite;}
 .ag-dot {position:absolute;width:7px;height:7px;border-radius:50%;background:#d5e5aa;box-shadow:0 0 15px #d5e5aa;animation:ag-pulse 3s ease-in-out infinite;}
 .ag-dot-one {top:22px;right:40px;}.ag-dot-two {bottom:36px;left:14px;animation-delay:1.4s;}
-.ag-art-label {position:absolute;bottom:-2px;color:#f4d3cb;font-size:9px;letter-spacing:2px;}
-[data-testid="stMetric"] {border:1px solid #e5e8e3 !important;border-left:3px solid #a6323a !important;border-radius:14px !important;padding:19px 18px !important;min-height:125px;box-shadow:0 4px 15px #25352a09 !important;animation:ag-enter .55s ease both;}
-[data-testid="stMetricValue"] {color:#48252a !important;font-size:clamp(19px,2.25vw,29px) !important;}
-[data-testid="stPlotlyChart"] {border:1px solid #e5e8e3 !important;border-radius:14px !important;box-shadow:0 4px 15px #25352a08 !important;transition:box-shadow .25s;}
+.ag-art-label {position:absolute;bottom:-2px;color:#E5E8D5;font-size:9px;letter-spacing:2px;}
+[data-testid="stMetric"] {border:1px solid #C4D2C2 !important;border-left:3px solid #B94B40 !important;border-radius:14px !important;padding:19px 18px !important;min-height:125px;box-shadow:0 4px 15px #25352a09 !important;animation:ag-enter .55s ease both;}
+[data-testid="stMetricValue"] {color:#24352D !important;font-size:clamp(19px,2.25vw,29px) !important;}
+[data-testid="stPlotlyChart"] {border:1px solid #C4D2C2 !important;border-radius:14px !important;box-shadow:0 4px 15px #25352a08 !important;transition:box-shadow .25s;}
 [data-testid="stPlotlyChart"]:hover {box-shadow:0 8px 24px #25352a12 !important;}
-[data-testid="stHeading"] h2 {font-size:1.45rem;letter-spacing:-.45px;color:#48252a !important;}
+[data-testid="stHeading"] h2 {font-size:1.45rem;letter-spacing:-.45px;color:#24352D !important;}
 @keyframes ag-enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes ag-float {0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(-10px) rotate(10deg)}}
 @keyframes ag-spin {to{transform:rotate(360deg)}}
@@ -412,88 +412,46 @@ section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {tr
 @media(prefers-reduced-motion:reduce){.ag-hero,.ag-pepper,.ag-orbit,.ag-dot,[data-testid="stMetric"]{animation:none !important;transition:none !important;}}
 
     
-/* Warm Clay & Sand — backdrop refinement, retaining original maroon UI */
-:root {
-    --ag-sand: #E8D7C7;
-    --ag-cream: #FFF9F2;
-    --ag-ink: #382823;
-    --ag-muted: #69564D;
-    --ag-edge: #D8C0AE;
-}
-.stApp {
-    background-color: #E8D7C7 !important;
-    background-image:
-        radial-gradient(ellipse at 96% 2%, rgba(175, 78, 65, .14), transparent 43%),
-        radial-gradient(ellipse at 0% 85%, rgba(187, 145, 91, .15), transparent 52%),
-        linear-gradient(135deg, #E4CDBB 0%, #F0E3D6 48%, #E7D6C6 100%) !important;
-    background-attachment: fixed !important;
-    color: var(--ag-ink) !important;
-}
-[data-testid="stAppViewContainer"], [data-testid="stMain"], .main,
-[data-testid="stMainBlockContainer"], [data-testid="stHeader"] {
-    background: transparent !important;
-}
-[data-testid="stMain"] [data-testid="stCaptionContainer"],
-[data-testid="stMain"] [data-testid="stCaptionContainer"] p,
-.main [data-testid="stCaptionContainer"], .main [data-testid="stCaptionContainer"] p {
-    color: var(--ag-muted) !important;
-}
-[data-testid="stMain"] [data-testid="stHeading"] h2,
-[data-testid="stMain"] [data-testid="stHeading"] h3 {
-    color: #542C2D !important;
-}
-[data-testid="stMain"] [data-testid="stMetric"],
-.main [data-testid="stMetric"] {
-    background: linear-gradient(155deg, #FFFDF9, #FCF2E8) !important;
-    border: 1px solid var(--ag-edge) !important;
-    border-left: 3px solid #A6323A !important;
-    box-shadow: 0 6px 18px rgba(79, 42, 30, .08) !important;
-}
-[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p {color:#6A5249 !important;}
-[data-testid="stMetricValue"] {color:#542C2D !important;}
-[data-testid="stPlotlyChart"], [data-testid="stDataFrame"],
-[data-testid="stExpander"], [data-testid="stVerticalBlockBorderWrapper"] > div {
-    border-color: var(--ag-edge) !important;
-}
-[data-testid="stPlotlyChart"], [data-testid="stExpander"] {
-    background: #FFFBF5 !important;
-    box-shadow: 0 5px 18px rgba(79, 42, 30, .07) !important;
-}
-[data-testid="stMain"] hr, .main hr {border-color:#CDB29E !important;}
-.ag-hero {box-shadow: 0 14px 32px rgba(79, 33, 32, .19) !important;}
 
-
-/* Readability refinement: stronger contrast on the warm backdrop. */
-.stApp [data-testid="stCaptionContainer"],
-.stApp [data-testid="stCaptionContainer"] * {
-    color: #392820 !important;
-    opacity: 1 !important;
-    -webkit-text-fill-color: #392820 !important;
-}
-.stApp [data-testid="stCaptionContainer"] p {
-    font-size: 0.94rem !important;
-    font-weight: 500 !important;
-    line-height: 1.75 !important;
-}
-/* Keep captions inside the dark maroon sidebar light and readable. */
-.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"],
-.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {
-    color: #FBEDE3 !important;
-    opacity: 1 !important;
-    -webkit-text-fill-color: #FBEDE3 !important;
-}
-.stApp [data-testid="stMetricLabel"],
-.stApp [data-testid="stMetricLabel"] p {
-    color: #49332B !important;
-    opacity: 1 !important;
-    font-weight: 600 !important;
-}
-.stApp [data-testid="stMetricValue"] { color: #542C2D !important; }
-.stApp [data-testid="stExpander"] summary p {
-    color: #392820 !important;
-    font-weight: 600 !important;
-}
-
+/* Botanical Executive: coherent surfaces, readable text, subtle botanical atmosphere. */
+:root {color-scheme:light; --ag-ink:#24352D; --ag-muted:#3C5145; --ag-surface:#FAF9F3; --ag-edge:#B9CABA; --ag-primary:#365747; --ag-accent:#B94B40;}
+.stApp {background-color:#DCE5D9 !important; background-image:radial-gradient(ellipse at 100% 0%,#C2D3C0 0%,transparent 48%),radial-gradient(ellipse at 0% 100%,#CBDAC9 0%,transparent 52%),linear-gradient(135deg,#D5E0D2 0%,#E7EDE2 52%,#D5E2D4 100%) !important;background-attachment:fixed !important;color:var(--ag-ink) !important;}
+[data-testid="stAppViewContainer"], [data-testid="stMain"], .main,[data-testid="stMainBlockContainer"], [data-testid="stHeader"] {background:transparent !important;}
+[data-testid="stMain"] h1,[data-testid="stMain"] h2,[data-testid="stMain"] h3,[data-testid="stMain"] h4,.main h2,.main h3 {color:#18352D !important;letter-spacing:-.035em;}
+[data-testid="stMain"] [data-testid="stMarkdownContainer"], [data-testid="stMain"] [data-testid="stMarkdownContainer"] p,[data-testid="stMain"] [data-testid="stMarkdownContainer"] li, .main p,.main li {color:#24352D !important;}
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] strong,[data-testid="stMain"] [data-testid="stMarkdownContainer"] b,.main strong {color:#18352D !important;}
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] * {color:#3C5145 !important;opacity:1 !important;-webkit-text-fill-color:#3C5145 !important;}
+.stApp [data-testid="stCaptionContainer"] p {font-size:.94rem !important;font-weight:500 !important;line-height:1.65 !important;}
+.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"],.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {color:#E0EADD !important;-webkit-text-fill-color:#E0EADD !important;}
+section[data-testid="stSidebar"] {background:linear-gradient(155deg,#142D26 0%,#213E33 65%,#365747 100%) !important;border-right:1px solid #365747 !important;}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a {background:#FFFFFF0D !important;border:1px solid #FFFFFF19 !important;color:#F4F7EF !important;box-shadow:none !important;}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover,section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:focus-visible {background:#FFFFFF22 !important;border-color:#C4A36D !important;}
+section[data-testid="stSidebar"] [data-baseweb="select"] > div {background:#F3F6EE !important;color:#24352D !important;border:1px solid #B9CABA !important;}
+section[data-testid="stSidebar"] [data-baseweb="tag"] {background:#DCE8D9 !important;}
+section[data-testid="stSidebar"] [data-baseweb="tag"] span {color:#18352D !important;}
+section[data-testid="stSidebar"] [data-baseweb="select"] svg {color:#365747 !important;}
+.ag-hero {background:linear-gradient(115deg,#18352D 0%,#294B3C 56%,#486B51 100%) !important;box-shadow:0 14px 32px #18352D26 !important;border:1px solid #577961;}
+.ag-hero:before {background:radial-gradient(ellipse at 85% 22%,#C4A36D35,transparent 52%),radial-gradient(ellipse at 20% 120%,#77927D33,transparent 60%);}
+.stApp .ag-hero h1,.stApp [data-testid="stMain"] .ag-hero h1 {color:#FFFDF5 !important;}
+.stApp .ag-hero h2,.stApp [data-testid="stMain"] .ag-hero h2 {color:#E0EDDC !important;}
+.stApp .ag-hero p,.stApp [data-testid="stMain"] [data-testid="stMarkdownContainer"] .ag-hero p {color:#E3ECE1 !important;}
+.stApp .ag-hero .ag-period strong,.stApp [data-testid="stMain"] [data-testid="stMarkdownContainer"] .ag-period strong {color:#FFFDF5 !important;}
+.ag-glass {background:linear-gradient(145deg,#E4EBCB26,#FFFFFF08);border:1px solid #D5E5C74D;}
+.ag-dot {background:#E2C78F;box-shadow:0 0 15px #E2C78F;}
+[data-testid="stMain"] [data-testid="stMetric"],.main [data-testid="stMetric"] {background:linear-gradient(155deg,#FFFEF8,#F1F5EB) !important;border:1px solid var(--ag-edge) !important;border-left:3px solid #365747 !important;box-shadow:0 5px 16px #18352D0D !important;}
+[data-testid="stMain"] [data-testid="stMetric"]:hover {border-color:#77927D !important;box-shadow:0 9px 23px #18352D20 !important;}
+.stApp [data-testid="stMetricLabel"],.stApp [data-testid="stMetricLabel"] p {color:#3C5145 !important;font-weight:600 !important;opacity:1 !important;}
+.stApp [data-testid="stMetricValue"] {color:#18352D !important;}
+[data-testid="stPlotlyChart"],[data-testid="stDataFrame"],[data-testid="stExpander"],[data-testid="stVerticalBlockBorderWrapper"] > div {border-color:var(--ag-edge) !important;}
+[data-testid="stPlotlyChart"],[data-testid="stExpander"],[data-testid="stDataFrame"] {background:#FAF9F3 !important;box-shadow:0 5px 18px #18352D0D !important;}
+.stApp [data-testid="stExpander"] summary p {color:#24352D !important;font-weight:600 !important;}
+[data-testid="stMain"] hr,.main hr {border-color:#B5C5B5 !important;margin-top:1rem;margin-bottom:1rem;}
+.stButton > button,.stDownloadButton > button {background:#365747 !important;border-color:#365747 !important;color:#FFFFFF !important;}
+.stButton > button:hover,.stDownloadButton > button:hover {background:#18352D !important;border-color:#18352D !important;}
+.stApp [data-testid="stMain"] .stButton > button p,.stApp [data-testid="stMain"] .stDownloadButton > button p {color:#FFFFFF !important;}
+section[data-testid="stSidebar"] .stButton > button {background:#E8EFE3 !important;color:#18352D !important;border-color:#C4D2C2 !important;}
+section[data-testid="stSidebar"] .stButton > button p,section[data-testid="stSidebar"] .stButton > button span {color:#18352D !important;}
+@media(prefers-reduced-motion:reduce){section[data-testid="stSidebar"] a,[data-testid="stMetric"],[data-testid="stPlotlyChart"]{transition:none !important;}}
 </style>
     """,
     unsafe_allow_html=True
@@ -530,7 +488,7 @@ with brand_col:
         'SIMALUNGUN<br>DASHBOARD'
         '</div>'
         '<div style="font-size:11px;'
-        'color:#F2DADA;'
+        'color:#DBE8DB;'
         'margin-top:7px;'
         'line-height:1.4;">'
         'Pusat Informasi Produksi Cabai'
@@ -797,11 +755,11 @@ fig1 = px.line(
     },
 
     color_discrete_sequence=[
-        "#28664f",
-        "#b44446",
-        "#c38b34",
-        "#426d9c",
-        "#806298"
+        "#365747",
+        "#B94B40",
+        "#A47B3D",
+        "#466C89",
+        "#79668E"
     ],
 
     labels={
@@ -840,12 +798,12 @@ fig1.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFBF5",
+    plot_bgcolor="#FAF9F3",
 
     font=dict(
         family="Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#24352D"
     ),
 
     hovermode="x unified",
@@ -871,13 +829,13 @@ fig1.update_layout(
         categoryorder="array",
         categoryarray=urutan_bulan,
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#C5D2C5"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#E0E7DC",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -921,11 +879,11 @@ fig2 = px.bar(
     text="produksi_ton",
 
     color_discrete_map={
-        "2021": "#28664f",
-        "2022": "#b44446",
-        "2023": "#c38b34",
-        "2024": "#426d9c",
-        "2025": "#806298"
+        "2021": "#365747",
+        "2022": "#B94B40",
+        "2023": "#A47B3D",
+        "2024": "#466C89",
+        "2025": "#79668E"
     },
 
     labels={
@@ -963,12 +921,12 @@ fig2.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFBF5",
+    plot_bgcolor="#FAF9F3",
 
     font=dict(
         family="Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#24352D"
     ),
 
     showlegend=False,
@@ -986,13 +944,13 @@ fig2.update_layout(
         title="Tahun Produksi",
         type="category",
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#C5D2C5"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#E0E7DC",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -1047,9 +1005,9 @@ fig3 = px.bar(
     },
 
     color_discrete_map={
-        "Cabai Besar": "#176B4D",
-        "Cabai Keriting": "#E0B04C",
-        "Cabai Rawit": "#4E79A7"
+        "Cabai Besar": "#365747",
+        "Cabai Keriting": "#A47B3D",
+        "Cabai Rawit": "#B94B40"
     },
 
     labels={
@@ -1084,12 +1042,12 @@ fig3.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFBF5",
+    plot_bgcolor="#FAF9F3",
 
     font=dict(
         family="Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#24352D"
     ),
 
     hovermode="closest",
@@ -1118,13 +1076,13 @@ fig3.update_layout(
         title="Tahun Produksi",
         type="category",
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#C5D2C5"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#E0E7DC",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -1177,11 +1135,11 @@ fig4 = px.line(
     },
 
     color_discrete_sequence=[
-        "#28664f",
-        "#b44446",
-        "#c38b34",
-        "#426d9c",
-        "#806298"
+        "#365747",
+        "#B94B40",
+        "#A47B3D",
+        "#466C89",
+        "#79668E"
     ],
 
     labels={
@@ -1223,12 +1181,12 @@ fig4.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFBF5",
+    plot_bgcolor="#FAF9F3",
 
     font=dict(
         family="Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#24352D"
     ),
 
     hovermode="x unified",
@@ -1254,13 +1212,13 @@ fig4.update_layout(
         categoryorder="array",
         categoryarray=urutan_bulan,
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#C5D2C5"
     ),
 
     yaxis=dict(
         title="Luas Panen (Ha)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#E0E7DC",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -1645,9 +1603,9 @@ else:
                     orientation="h",
 
                     color_discrete_map={
-                        "Meningkat": "#238B57",
-                        "Menurun": "#D95B55",
-                        "Stabil": "#D9A441"
+                        "Meningkat": "#23724E",
+                        "Menurun": "#B94B40",
+                        "Stabil": "#A47B3D"
                     },
 
                     labels={
@@ -1679,12 +1637,12 @@ else:
                     height=420,
 
                     paper_bgcolor="rgba(0,0,0,0)",
-                    plot_bgcolor="#FFFBF5",
+                    plot_bgcolor="#FAF9F3",
 
                     font=dict(
                         family="Arial, sans-serif",
                         size=12,
-                        color="#365344"
+                        color="#24352D"
                     ),
 
                     hovermode="closest",
@@ -1713,7 +1671,7 @@ else:
                     zeroline=True,
                     zerolinewidth=1.5,
                     zerolinecolor="#9BAFA2",
-                    gridcolor="#E7EEE9"
+                    gridcolor="#E0E7DC"
                 )
 
                 # SUMBU Y
@@ -1907,9 +1865,9 @@ else:
             text="Label",
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#365747",
+                "Cabai Keriting": "#A47B3D",
+                "Cabai Rawit": "#B94B40"
             },
 
             labels={
@@ -1948,12 +1906,12 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFBF5",
+            plot_bgcolor="#FAF9F3",
 
             font=dict(
                 family="Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#24352D"
             ),
 
             showlegend=False,
@@ -1975,7 +1933,7 @@ else:
 
             rangemode="tozero",
 
-            gridcolor="#E7EEE9",
+            gridcolor="#E0E7DC",
 
             zeroline=False,
 
@@ -2156,9 +2114,9 @@ else:
             color="komoditas",
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#365747",
+                "Cabai Keriting": "#A47B3D",
+                "Cabai Rawit": "#B94B40"
             }
         )
 
@@ -2202,12 +2160,12 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFBF5",
+            plot_bgcolor="#FAF9F3",
 
             font=dict(
                 family="Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#24352D"
             ),
 
             showlegend=True,
@@ -2564,9 +2522,9 @@ else:
             },
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#365747",
+                "Cabai Keriting": "#A47B3D",
+                "Cabai Rawit": "#B94B40"
             },
 
             labels={
@@ -2607,12 +2565,12 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFBF5",
+            plot_bgcolor="#FAF9F3",
 
             font=dict(
                 family="Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#24352D"
             ),
 
             showlegend=False,
@@ -2631,14 +2589,14 @@ else:
         fig_lahan.update_xaxes(
             title="Jenis Komoditas",
             showgrid=False,
-            linecolor="#DCE8DF"
+            linecolor="#C5D2C5"
         )
 
         # SUMBU Y
         fig_lahan.update_yaxes(
             title="Produktivitas (Ton/Ha)",
             rangemode="tozero",
-            gridcolor="#E7EEE9",
+            gridcolor="#E0E7DC",
             zeroline=False,
             tickformat=".2f"
         )
@@ -2798,9 +2756,9 @@ else:
                 },
 
                 color_discrete_map={
-                    "Cabai Besar": "#176B4D",
-                    "Cabai Keriting": "#E0B04C",
-                    "Cabai Rawit": "#4E79A7"
+                    "Cabai Besar": "#365747",
+                    "Cabai Keriting": "#A47B3D",
+                    "Cabai Rawit": "#B94B40"
                 },
 
                 labels={
@@ -2835,12 +2793,12 @@ else:
                 height=460,
 
                 paper_bgcolor="rgba(0,0,0,0)",
-                plot_bgcolor="#FFFBF5",
+                plot_bgcolor="#FAF9F3",
 
                 font=dict(
                     family="Arial, sans-serif",
                     size=12,
-                    color="#365344"
+                    color="#24352D"
                 ),
 
                 hovermode="x unified",
@@ -2865,13 +2823,13 @@ else:
                     title="Tahun",
                     dtick=1,
                     showgrid=False,
-                    linecolor="#DCE8DF"
+                    linecolor="#C5D2C5"
                 ),
 
                 yaxis=dict(
                     title="Produktivitas (Ton/Ha)",
                     rangemode="tozero",
-                    gridcolor="#E7EEE9",
+                    gridcolor="#E0E7DC",
                     zeroline=False,
                     tickformat=".2f"
                 )
