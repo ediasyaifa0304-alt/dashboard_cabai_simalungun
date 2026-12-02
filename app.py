@@ -411,7 +411,58 @@ section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {tr
 @media(max-width:460px){.ag-hero{flex-direction:column;align-items:flex-start}.ag-art{align-self:center;height:120px}.ag-hero h1{font-size:28px !important}}
 @media(prefers-reduced-motion:reduce){.ag-hero,.ag-pepper,.ag-orbit,.ag-dot,[data-testid="stMetric"]{animation:none !important;transition:none !important;}}
 
-    </style>
+    
+/* Warm Clay & Sand — backdrop refinement, retaining original maroon UI */
+:root {
+    --ag-sand: #E8D7C7;
+    --ag-cream: #FFF9F2;
+    --ag-ink: #382823;
+    --ag-muted: #69564D;
+    --ag-edge: #D8C0AE;
+}
+.stApp {
+    background-color: #E8D7C7 !important;
+    background-image:
+        radial-gradient(ellipse at 96% 2%, rgba(175, 78, 65, .14), transparent 43%),
+        radial-gradient(ellipse at 0% 85%, rgba(187, 145, 91, .15), transparent 52%),
+        linear-gradient(135deg, #E4CDBB 0%, #F0E3D6 48%, #E7D6C6 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--ag-ink) !important;
+}
+[data-testid="stAppViewContainer"], [data-testid="stMain"], .main,
+[data-testid="stMainBlockContainer"], [data-testid="stHeader"] {
+    background: transparent !important;
+}
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p,
+.main [data-testid="stCaptionContainer"], .main [data-testid="stCaptionContainer"] p {
+    color: var(--ag-muted) !important;
+}
+[data-testid="stMain"] [data-testid="stHeading"] h2,
+[data-testid="stMain"] [data-testid="stHeading"] h3 {
+    color: #542C2D !important;
+}
+[data-testid="stMain"] [data-testid="stMetric"],
+.main [data-testid="stMetric"] {
+    background: linear-gradient(155deg, #FFFDF9, #FCF2E8) !important;
+    border: 1px solid var(--ag-edge) !important;
+    border-left: 3px solid #A6323A !important;
+    box-shadow: 0 6px 18px rgba(79, 42, 30, .08) !important;
+}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p {color:#6A5249 !important;}
+[data-testid="stMetricValue"] {color:#542C2D !important;}
+[data-testid="stPlotlyChart"], [data-testid="stDataFrame"],
+[data-testid="stExpander"], [data-testid="stVerticalBlockBorderWrapper"] > div {
+    border-color: var(--ag-edge) !important;
+}
+[data-testid="stPlotlyChart"], [data-testid="stExpander"] {
+    background: #FFFBF5 !important;
+    box-shadow: 0 5px 18px rgba(79, 42, 30, .07) !important;
+}
+[data-testid="stMain"] hr, .main hr {border-color:#CDB29E !important;}
+.ag-hero {box-shadow: 0 14px 32px rgba(79, 33, 32, .19) !important;}
+
+</style>
     """,
     unsafe_allow_html=True
 )
@@ -757,7 +808,7 @@ fig1.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFFFF",
+    plot_bgcolor="#FFFBF5",
 
     font=dict(
         family="Arial, sans-serif",
@@ -880,7 +931,7 @@ fig2.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFFFF",
+    plot_bgcolor="#FFFBF5",
 
     font=dict(
         family="Arial, sans-serif",
@@ -1001,7 +1052,7 @@ fig3.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFFFF",
+    plot_bgcolor="#FFFBF5",
 
     font=dict(
         family="Arial, sans-serif",
@@ -1140,7 +1191,7 @@ fig4.update_layout(
 
     paper_bgcolor="rgba(0,0,0,0)",
 
-    plot_bgcolor="#FFFFFF",
+    plot_bgcolor="#FFFBF5",
 
     font=dict(
         family="Arial, sans-serif",
@@ -1596,7 +1647,7 @@ else:
                     height=420,
 
                     paper_bgcolor="rgba(0,0,0,0)",
-                    plot_bgcolor="#FFFFFF",
+                    plot_bgcolor="#FFFBF5",
 
                     font=dict(
                         family="Arial, sans-serif",
@@ -1865,7 +1916,7 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFFFF",
+            plot_bgcolor="#FFFBF5",
 
             font=dict(
                 family="Arial, sans-serif",
@@ -2119,7 +2170,7 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFFFF",
+            plot_bgcolor="#FFFBF5",
 
             font=dict(
                 family="Arial, sans-serif",
@@ -2524,7 +2575,7 @@ else:
 
             paper_bgcolor="rgba(0,0,0,0)",
 
-            plot_bgcolor="#FFFFFF",
+            plot_bgcolor="#FFFBF5",
 
             font=dict(
                 family="Arial, sans-serif",
@@ -2752,7 +2803,7 @@ else:
                 height=460,
 
                 paper_bgcolor="rgba(0,0,0,0)",
-                plot_bgcolor="#FFFFFF",
+                plot_bgcolor="#FFFBF5",
 
                 font=dict(
                     family="Arial, sans-serif",
