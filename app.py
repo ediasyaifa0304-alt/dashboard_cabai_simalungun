@@ -24,507 +24,123 @@ st.set_page_config(
     page_icon="🌶️",
     layout="wide"
 )
-st.markdown(
-    """
-        <style>
-
-    /* =========================================
-       1. BACKGROUND UTAMA
-    ========================================= */
-
-    :root {
-        color-scheme: light;
-    }
-
-   
-
-
-
-.stApp {
-    background: #F4F1EC !important;
-    color: #263238 !important;
-}
-
-
-[data-testid="stAppViewContainer"] {
-    background: transparent !important;
-}
-
-[data-testid="stHeader"] {
-    background: transparent !important;
-}
-
-
-
-/* =========================================
-   2. WARNA TEKS UTAMA - CHILI PREMIUM
-========================================= */
-
-.main,
-.main p,
-.main li,
-.main label,
-.main [data-testid="stMarkdownContainer"],
-.main [data-testid="stCaptionContainer"] {
-    color: #263238 !important;
-}
-
-.main h1 {
-    color: #7A1C1C !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.8px;
-}
-
-.main h2,
-.main h3 {
-    color: #8E1B1B !important;
-    font-weight: 800 !important;
-}
-
-.main strong,
-.main b {
-    color: #651414 !important;
-}
-
-.main a {
-    color: #C62828 !important;
-}
-
- 
-/* =========================================
-   3. SIDEBAR - CHILI MAROON
-========================================= */
-
-section[data-testid="stSidebar"] {
-    background: linear-gradient(
-        180deg,
-        #651414 0%,
-        #8E1B1B 100%
-    ) !important;
-
-    border-right: 1px solid #5A1010;
-}
-
-section[data-testid="stSidebar"] > div {
-    background: transparent !important;
-    padding-top: 1.5rem;
-}
-
-section[data-testid="stSidebar"] h1,
-section[data-testid="stSidebar"] h2,
-section[data-testid="stSidebar"] h3,
-section[data-testid="stSidebar"] p {
-    color: #FFFFFF !important;
-}
-
-section[data-testid="stSidebar"]
-[data-testid="stCaptionContainer"] {
-    color: #F2DADA !important;
-}
-
-section[data-testid="stSidebar"]
-[data-testid="stWidgetLabel"] p {
-    color: #FFFFFF !important;
-    font-weight: 700;
-}
-
-section[data-testid="stSidebar"]
-[data-baseweb="select"] > div {
-    background: #FFFFFF !important;
-    border: 1px solid #E8D2D2 !important;
-    border-radius: 9px;
-}
-
-section[data-testid="stSidebar"]
-[data-baseweb="select"] input {
-    color: #3B2222 !important;
-}
-
-section[data-testid="stSidebar"]
-[data-baseweb="tag"] {
-    background: #FCE8E6 !important;
-}
-
-section[data-testid="stSidebar"]
-[data-baseweb="tag"] span {
-    color: #8E1B1B !important;
-}
-
-section[data-testid="stSidebar"]
-.stButton > button {
-    background: #FFFFFF !important;
-    color: #8E1B1B !important;
-    border: 1px solid #E8D2D2;
-    font-weight: 700;
-}
-
-
-/* =========================================
-   4. KARTU STATISTIK - CHILI PREMIUM
-========================================= */
-
-[data-testid="stMetric"] {
-    background: #FFFFFF !important;
-
-    border: 1px solid #E7D9D5 !important;
-    border-left: 5px solid #C62828 !important;
-
-    border-radius: 18px !important;
-    padding: 24px 22px !important;
-    min-height: 145px;
-
-    box-shadow: 0 6px 20px
-        rgba(100, 25, 25, 0.08) !important;
-
-    transition: all 0.25s ease;
-}
-
-[data-testid="stMetric"]:hover {
-    transform: translateY(-4px);
-    border-color: #D88B83 !important;
-
-    box-shadow: 0 12px 26px
-        rgba(100, 25, 25, 0.13) !important;
-}
-
-[data-testid="stMetricLabel"] {
-    color: #667085 !important;
-    font-size: 13px !important;
-    font-weight: 750 !important;
-    letter-spacing: 0.4px;
-}
-
-[data-testid="stMetricValue"] {
-    color: #8E1B1B !important;
-    font-size: 30px !important;
-    font-weight: 850 !important;
-    letter-spacing: -0.5px;
-}
-
-[data-testid="stMetricDelta"] {
-    font-weight: 700 !important;
-}
-    /* =========================================
-       5. TOMBOL
-    ========================================= */
-
-
-.stButton > button,
-.stDownloadButton > button {
-    background: #8E1B1B !important;
-    color: #FFFFFF !important;
-
-    border-radius: 11px;
-    border: 1px solid #8E1B1B;
-    font-weight: 700;
-    min-height: 43px;
-
-    transition: all 0.2s ease;
-}
-
-.stButton > button:hover,
-.stDownloadButton > button:hover {
-    background: #C62828 !important;
-    border-color: #C62828 !important;
-    color: #FFFFFF !important;
-}
-    
-/* =========================================
-   6. TAB NAVIGASI - NAVY CORPORATE
-========================================= */
-
-.stTabs [data-baseweb="tab-list"] {
-    gap: 8px;
-    border-bottom: 1px solid #E7D9D5;
-}
-
-.stTabs [data-baseweb="tab"] {
-    background: #F5E8E5;
-    color: #7A1C1C !important;
-    border-radius: 10px 10px 0 0;
-    padding: 11px 17px;
-    font-weight: 700;
-}
-
-.stTabs [aria-selected="true"] {
-    background: #8E1B1B !important;
-    color: #FFFFFF !important;
-}
-
-.stTabs [aria-selected="true"] * {
-    color: #FFFFFF !important;
-}
-
-/* 7. KARTU GRAFIK */
-
-div[data-testid="stPlotlyChart"] {
-    background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
-    border-radius: 17px;
-    padding: 12px;
-    box-shadow: 0 4px 15px
-        rgba(80, 30, 30, 0.06);
-}
-
-/* 8. TABEL DATA */
-
-div[data-testid="stDataFrame"] {
-    background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
-    border-radius: 13px;
-    overflow: hidden;
-}
-
-/* 9. EXPANDER */
-
-div[data-testid="stExpander"] {
-    background: #FFFFFF !important;
-    border: 1px solid #E7D9D5;
-    border-radius: 13px;
-}
-
-/* 10. PEMBATAS */
-
-hr {
-    border-color: #D9CBC6;
-    margin-top: 1.5rem;
-    margin-bottom: 1.5rem;
-}
-    /* =========================================
-       11. RESPONSIVE MOBILE
-    ========================================= */
-
-    @media screen and (max-width: 768px) {
-
-        .block-container {
-            padding-left: 1rem;
-            padding-right: 1rem;
-            padding-top: 1rem;
-        }
-
-        [data-testid="stMetric"] {
-            padding: 12px;
-        }
-
-        [data-testid="stMetricValue"] {
-            font-size: 1.3rem !important;
-        }
-
-        .main h1 {
-            font-size: 1.7rem !important;
-        }
-
-        .main h2 {
-            font-size: 1.35rem !important;
-        }
-    }
-
-/* SIDEBAR MENU - FORCE LIGHT TEXT */
-
-section[data-testid="stSidebar"]
-[data-testid="stMarkdownContainer"] a,
-section[data-testid="stSidebar"]
-[data-testid="stMarkdownContainer"] a:link,
-section[data-testid="stSidebar"]
-[data-testid="stMarkdownContainer"] a:visited {
-
-    color: #FFFFFF !important;
-
-    text-decoration: none !important;
-
-    background: rgba(255,255,255,0.09) !important;
-
-    border: 1px solid rgba(255,255,255,0.13) !important;
-
-    border-radius: 10px !important;
-
-    display: block !important;
-
-    padding: 11px 13px !important;
-
-    margin: 7px 0 !important;
-
-    font-weight: 600 !important;
-}
-
-section[data-testid="stSidebar"]
-[data-testid="stMarkdownContainer"] a:hover {
-
-    color: #FFFFFF !important;
-
-    background: rgba(255,255,255,0.22) !important;
-
-    border-color: rgba(255,255,255,0.35) !important;
-
-    text-decoration: none !important;
-}
-/* =====================================
-   FIX TULISAN TOMBOL SIDEBAR
-===================================== */
-
-section[data-testid="stSidebar"] .stButton > button {
-    background: #FFFFFF !important;
-    color: #651414 !important;
-    border: 1px solid #E7B8B8 !important;
-    font-weight: 800 !important;
-}
-
-section[data-testid="stSidebar"] .stButton > button p,
-section[data-testid="stSidebar"] .stButton > button span {
-    color: #651414 !important;
-}
-
-/* Executive dashboard: refined surfaces and restrained motion */
-.stApp {background:#f6f7f5 !important;}
-.block-container {max-width:1440px; padding-top:2.1rem; padding-bottom:3rem;}
-section[data-testid="stSidebar"] {background:linear-gradient(165deg,#32191b,#591e25 70%,#70272c) !important;}
-section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a {font-size:13px; transition:background .2s,transform .2s;}
-section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] a:hover {transform:translateX(3px);}
-.ag-hero {position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:292px; padding:36px 42px; border-radius:22px; background:linear-gradient(115deg,#421b22 0%,#801f29 62%,#b33435 100%); box-shadow:0 12px 30px #50212a20; animation:ag-enter .65s ease both;}
-.ag-hero:before {content:''; position:absolute; inset:0; z-index:-1; background:radial-gradient(ellipse at 85% 22%,#ffffff17,transparent 55%);}
-.ag-copy {flex:1; min-width:0; z-index:2;}
-.ag-kicker {display:flex; align-items:center; gap:9px; color:#f7d8c7; font-size:11px; font-weight:750; letter-spacing:1.8px;}
-.ag-kicker span {width:7px;height:7px;border-radius:50%;background:#c4dca1;box-shadow:0 0 0 4px #c4dca126;}
-.ag-hero h1 {color:#fff !important; font-size:clamp(28px,3.1vw,48px) !important; font-weight:800 !important; line-height:1.1; margin:17px 0 8px; letter-spacing:-1.5px; padding:0;}
-.ag-hero h2 {color:#f3dbd5 !important; font-size:clamp(18px,2vw,24px) !important; font-weight:500 !important; margin:0; padding:0;}
-.ag-hero p {color:#f4dfdb !important; font-size:14px; line-height:1.65; max-width:530px; margin:16px 0 20px;}
-.ag-period {display:inline-flex;align-items:center;gap:13px;border:1px solid #ffffff38;background:#ffffff12;border-radius:8px;padding:9px 12px;color:#f5ddd4;font-size:10px;letter-spacing:1px;}
-.ag-period strong {color:white !important;font-size:13px;letter-spacing:.2px;}
-.ag-art {position:relative; width:250px; height:230px; flex:none;display:grid;place-items:center;}
-.ag-glass {width:178px;height:178px;border-radius:35px;background:linear-gradient(145deg,#ffffff25,#ffffff08);border:1px solid #ffffff38;box-shadow:0 20px 35px #300b2038,inset 0 1px 0 #ffffff25;display:grid;place-items:center;transform:rotate(-7deg);}
-.ag-pepper {width:162px;height:162px;overflow:visible;filter:drop-shadow(0 13px 9px #300b2055);animation:ag-float 4.8s ease-in-out infinite;}
-.ag-orbit {position:absolute;width:242px;height:242px;border:1px solid #ffffff20;border-radius:50%;}
-.ag-orbit-2 {width:310px;height:310px;border-style:dashed;animation:ag-spin 45s linear infinite;}
-.ag-dot {position:absolute;width:7px;height:7px;border-radius:50%;background:#d5e5aa;box-shadow:0 0 15px #d5e5aa;animation:ag-pulse 3s ease-in-out infinite;}
-.ag-dot-one {top:22px;right:40px;}.ag-dot-two {bottom:36px;left:14px;animation-delay:1.4s;}
-.ag-art-label {position:absolute;bottom:-2px;color:#f4d3cb;font-size:9px;letter-spacing:2px;}
-[data-testid="stMetric"] {border:1px solid #e5e8e3 !important;border-left:3px solid #a6323a !important;border-radius:14px !important;padding:19px 18px !important;min-height:125px;box-shadow:0 4px 15px #25352a09 !important;animation:ag-enter .55s ease both;}
-[data-testid="stMetricValue"] {color:#48252a !important;font-size:clamp(19px,2.25vw,29px) !important;}
-[data-testid="stPlotlyChart"] {border:1px solid #e5e8e3 !important;border-radius:14px !important;box-shadow:0 4px 15px #25352a08 !important;transition:box-shadow .25s;}
-[data-testid="stPlotlyChart"]:hover {box-shadow:0 8px 24px #25352a12 !important;}
-[data-testid="stHeading"] h2 {font-size:1.45rem;letter-spacing:-.45px;color:#48252a !important;}
-@keyframes ag-enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@keyframes ag-float {0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(-10px) rotate(10deg)}}
-@keyframes ag-spin {to{transform:rotate(360deg)}}
-@keyframes ag-pulse {0%,100%{opacity:.45}50%{opacity:1}}
-@media(max-width:720px){.ag-hero{padding:25px;min-height:0;gap:12px}.ag-art{width:120px;height:145px}.ag-glass{width:105px;height:105px;border-radius:22px}.ag-pepper{width:97px;height:97px}.ag-orbit{width:140px;height:140px}.ag-orbit-2{width:180px;height:180px}.ag-art-label{display:none}.ag-kicker{font-size:9px;letter-spacing:.8px}}
-@media(max-width:460px){.ag-hero{flex-direction:column;align-items:flex-start}.ag-art{align-self:center;height:120px}.ag-hero h1{font-size:28px !important}}
-@media(prefers-reduced-motion:reduce){.ag-hero,.ag-pepper,.ag-orbit,.ag-dot,[data-testid="stMetric"]{animation:none !important;transition:none !important;}}
-
-    </style>
-    """,
-    unsafe_allow_html=True
-)
-
-# =========================================
-# MENU NAVIGASI DASHBOARD - STABIL
-# =========================================
-
-
-# =========================================
-# IDENTITAS SIDEBAR - KABUPATEN SIMALUNGUN
-# =========================================
-
-logo_col, brand_col = st.sidebar.columns(
-    [1, 3],
-    gap="small"
-)
-
+st.markdown(r"""<style>
+:root {color-scheme:light; --ink:#18372f; --muted:#60736b; --paper:#f4f6f1; --green:#216653; --red:#bd473e; --gold:#c49b55; --border:#e1e7df;}
+.stApp, [data-testid="stAppViewContainer"] {background:#f4f6f1 !important; color:#18372f !important;}
+[data-testid="stHeader"] {background:rgba(244,246,241,.95) !important;}
+[data-testid="stHeader"] button {color:#18372f !important;}
+.block-container {max-width:1450px; padding:2.1rem 2.6rem 3rem;}
+[data-testid="stMainBlockContainer"], [data-testid="stSidebar"] {font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;}
+[data-testid="stMainBlockContainer"] h1,[data-testid="stMainBlockContainer"] h2,[data-testid="stMainBlockContainer"] h3 {color:#18372f; font-weight:750; letter-spacing:-.035em; line-height:1.25;}
+[data-testid="stMainBlockContainer"] h2 {font-size:clamp(1.25rem,2vw,1.65rem); padding-top:.3rem;}
+[data-testid="stMainBlockContainer"] h3 {font-size:1.13rem;}
+[data-testid="stMainBlockContainer"] p {color:#354c43; line-height:1.65;}
+[data-testid="stCaptionContainer"] p {font-size:.82rem; color:#60736b !important;}
+[data-testid="stMainBlockContainer"] a {color:#216653;}
+hr {border-color:#e0e7dd !important; margin:1.1rem 0 !important;}
+/* Sidebar */
+section[data-testid="stSidebar"] {background:linear-gradient(175deg,#102e28 0%,#193e33 75%,#225044) !important; border-right:1px solid #244b40;}
+section[data-testid="stSidebar"] > div {background:transparent !important;}
+section[data-testid="stSidebar"] h1,section[data-testid="stSidebar"] h2,section[data-testid="stSidebar"] h3,section[data-testid="stSidebar"] p,section[data-testid="stSidebar"] label {color:#f4f7ef !important;}
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {color:#c1d5ca !important;}
+section[data-testid="stSidebar"] hr {border-color:#ffffff22 !important;}
+.brand-name {font-size:17px;font-weight:750;letter-spacing:-.4px;color:#fff;line-height:1.25;}
+.brand-note {font-size:11px;color:#b7cec0;line-height:1.5;margin-top:5px;}
+.nav-heading {font-size:10px;font-weight:750;letter-spacing:1.6px;color:#abc6b6;margin:10px 0 6px;}
+.side-nav {display:flex;flex-direction:column;gap:4px;}
+.side-nav a {display:flex;align-items:center;gap:10px;color:#e9f3ed !important;text-decoration:none !important;font-size:12.5px;font-weight:550;padding:10px 11px;border-radius:9px;border:1px solid transparent;transition:background .2s,transform .2s;}
+.side-nav a:hover,.side-nav a:focus-visible {background:#ffffff14;border-color:#ffffff24;transform:translateX(3px);}
+.side-nav .nav-no {color:#e4bd79;font-size:10px;font-weight:750;min-width:20px;}
+section[data-testid="stSidebar"] [data-baseweb="select"] > div {background:#fcfdf9 !important;border:1px solid #cddbd1 !important;border-radius:9px;color:#17372e !important;}
+section[data-testid="stSidebar"] [data-baseweb="select"] input {color:#17372e !important;}
+section[data-testid="stSidebar"] [data-baseweb="select"] svg {color:#38624f !important;}
+section[data-testid="stSidebar"] [data-baseweb="tag"] {background:#e2eee5 !important;border-radius:6px;}
+section[data-testid="stSidebar"] [data-baseweb="tag"] span {color:#214c3c !important;}
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {font-size:13px;font-weight:650;}
+/* Cards, tables, charts */
+.kpi-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:4px 0 12px;}
+.kpi-card {background:#fff;position:relative;overflow:hidden;border:1px solid #dfe7df;border-radius:17px;padding:20px 19px 18px;box-shadow:0 5px 20px #15392a08;min-height:166px;animation:rise .55s ease both;transition:transform .22s,box-shadow .22s;}
+.kpi-card:nth-child(2){animation-delay:.09s}.kpi-card:nth-child(3){animation-delay:.18s}
+.kpi-card:hover {transform:translateY(-4px);box-shadow:0 12px 28px #15392a13;}
+.kpi-top {display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.kpi-label {font-size:11px;font-weight:750;letter-spacing:.7px;text-transform:uppercase;color:#556b60;}
+.kpi-symbol {width:37px;height:37px;display:grid;place-items:center;flex:none;border-radius:11px;font-size:20px;font-weight:600;background:#e6f1e8;color:#216653;}
+.kpi-card.red .kpi-symbol {background:#faeae6;color:#b8433a;}.kpi-card.gold .kpi-symbol {background:#f7efde;color:#936b26;}
+.kpi-value {font-size:clamp(1.5rem,2.7vw,2.35rem);font-weight:780;letter-spacing:-1.2px;color:#18372f;font-variant-numeric:tabular-nums;line-height:1.25;margin:16px 0 7px;overflow-wrap:anywhere;}
+.kpi-unit {font-size:12px;letter-spacing:0;font-weight:600;color:#60736b;white-space:nowrap;}
+.kpi-note {font-size:12px;color:#60736b;line-height:1.5;}
+.filter-summary {font-size:12px;color:#4a6255;padding:10px 14px;background:#e9efe6;border-radius:9px;margin:0 0 10px;border:1px solid #dde7da;}
+[data-testid="stMetric"] {background:#fff !important;border:1px solid #e0e7df !important;border-radius:13px !important;padding:17px 16px !important;min-height:105px;box-shadow:0 4px 14px #15392a07;transition:transform .2s,box-shadow .2s;}
+[data-testid="stMetric"]:hover {transform:translateY(-2px);box-shadow:0 9px 20px #15392a12;}
+[data-testid="stMetricLabel"] p {font-size:12px !important;color:#546b60 !important;font-weight:650;}
+[data-testid="stMetricValue"], [data-testid="stMetricValue"] > div {color:#18372f !important;font-size:clamp(1.15rem,2.1vw,1.7rem) !important;font-weight:750 !important;letter-spacing:-.5px;}
+[data-testid="stPlotlyChart"] {background:#fff !important;border:1px solid #e0e7df;border-radius:16px;padding:10px;box-shadow:0 4px 18px #15392a07;transition:box-shadow .2s;overflow:hidden;}
+[data-testid="stPlotlyChart"]:hover {box-shadow:0 8px 22px #15392a12;}
+[data-testid="stDataFrame"],[data-testid="stExpander"] {background:#fff !important;border:1px solid #e0e7df;border-radius:12px;overflow:hidden;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-color:#e0e7df !important;border-radius:14px !important;}
+.stButton > button,.stDownloadButton > button {background:#216653 !important;color:#fff !important;border:1px solid #216653 !important;border-radius:10px;min-height:43px;transition:background .18s,transform .18s;}
+.stButton > button p,.stDownloadButton > button p {color:#fff !important;font-weight:650;}
+.stButton > button:hover,.stDownloadButton > button:hover {background:#174d3e !important;transform:translateY(-1px);}
+section[data-testid="stSidebar"] .stButton > button {background:#e5efe6 !important;border-color:#e5efe6 !important;color:#17372e !important;}
+section[data-testid="stSidebar"] .stButton > button p {color:#17372e !important;}
+.stTabs [data-baseweb="tab"] {color:#35574a;font-weight:650;}
+.stTabs [aria-selected="true"] {color:#216653 !important;}
+@keyframes rise {from {opacity:0;transform:translateY(10px)}to {opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.block-container {padding:1.5rem 1rem 2rem;}.kpi-grid{gap:10px;}.kpi-card{padding:15px;}}
+@media(max-width:650px){.kpi-grid{grid-template-columns:1fr;}.kpi-card{min-height:0;}.kpi-value{margin:8px 0 5px;}.kpi-symbol{width:32px;height:32px;}.block-container{padding-top:1rem;}}
+@media(prefers-reduced-motion:reduce){.kpi-card,.side-nav a,[data-testid="stMetric"],.stButton > button,.stDownloadButton > button{animation:none !important;transition:none !important;}}
+</style>""", unsafe_allow_html=True)
+
+# Identitas dan navigasi; logo asli tetap digunakan jika tersedia.
+from pathlib import Path
+logo_col, brand_col = st.sidebar.columns([1, 3], gap="small")
 with logo_col:
-    st.image(
-        "logo_simalungun.png",
-        width=65
-    )
-
-
+    if Path("logo_simalungun.png").is_file():
+        st.image("logo_simalungun.png", width=60)
 with brand_col:
-    st.markdown(
-        '<div style="padding-top:5px;">'
-        '<div style="font-size:16px;'
-        'font-weight:850;'
-        'color:#FFFFFF;'
-        'line-height:1.3;">'
-        'SIMALUNGUN<br>DASHBOARD'
-        '</div>'
-        '<div style="font-size:11px;'
-        'color:#F2DADA;'
-        'margin-top:7px;'
-        'line-height:1.4;">'
-        'Pusat Informasi Produksi Cabai'
-        '</div>'
-        '</div>',
-        unsafe_allow_html=True
-    )
-
-st.sidebar.markdown("---")
-
-st.sidebar.markdown("**MENU UTAMA**")
-
-st.sidebar.markdown(
-    "[🏠 Ringkasan Dashboard](#ringkasan-dashboard)"
-)
-
-st.sidebar.markdown(
-    "[📈 Tren Produksi Bulanan](#grafik-bulanan)"
-)
-
-st.sidebar.markdown(
-    "[📊 Perbandingan Tahunan](#perbandingan-tahunan)"
-)
-
-st.sidebar.markdown(
-    "[📉 Analisis Tren Komoditas](#analisis-tren-komoditas)"
-)
-
-st.sidebar.markdown(
-    "[🥧 Kontribusi Komoditas](#kontribusi-komoditas)"
-)
-
-st.sidebar.markdown(
-    "[🌱 Produktivitas dan Luas Panen](#produktivitas-lahan)"
-)
-
-st.sidebar.markdown(
-    "[📋 Data Produksi Bulanan](#data-bulanan)"
-)
-
+    st.markdown('<div class="brand-name">Simalungun<br>Data Pertanian</div><div class="brand-note">Dashboard produksi hortikultura</div>', unsafe_allow_html=True)
+st.sidebar.divider()
+nav_items = [
+    ("ringkasan-dashboard", "Ringkasan dashboard"),
+    ("grafik-bulanan", "Tren produksi bulanan"),
+    ("perbandingan-tahunan", "Perbandingan tahunan"),
+    ("produksi-komoditas", "Produksi per komoditas"),
+    ("luas-panen", "Perkembangan luas panen"),
+    ("data-bulanan", "Data produksi bulanan"),
+    ("analisis-otomatis", "Ringkasan analisis"),
+    ("analisis-tren-komoditas", "Tren komoditas"),
+    ("kontribusi-komoditas", "Kontribusi komoditas"),
+    ("produktivitas-lahan", "Produktivitas dan efisiensi"),
+    ("unduh-laporan", "Unduh laporan"),
+]
+st.sidebar.markdown('<div class="nav-heading">NAVIGASI</div><nav class="side-nav">' + ''.join(f'<a href="#{target}"><span class="nav-no">{i:02d}</span>{label}</a>' for i,(target,label) in enumerate(nav_items,1)) + '</nav>', unsafe_allow_html=True)
 st.sidebar.divider()
 
-# =========================================
-# HERO SECTION - PREMIUM DASHBOARD
-# =========================================
-
-st.markdown(
-    """
-<div class="ag-hero">
-  <div class="ag-copy">
-    <div class="ag-kicker"><span></span> PUSAT INFORMASI PERTANIAN</div>
-    <h1>Dashboard Produksi Cabai</h1>
-    <h2>Kabupaten Simalungun</h2>
-    <p>Analisis produksi, luas panen, dan produktivitas cabai dalam satu dashboard interaktif.</p>
-    <div class="ag-period">PERIODE DATA <strong>2021–2025</strong></div>
-  </div>
-  <div class="ag-art" aria-hidden="true">
-    <div class="ag-orbit"></div><div class="ag-orbit ag-orbit-2"></div>
-    <div class="ag-glass">
-      <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" class="ag-pepper">
-        <defs>
-          <linearGradient id="pepperRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8266"/><stop offset=".4" stop-color="#ed4037"/><stop offset="1" stop-color="#8d101f"/></linearGradient>
-          <linearGradient id="pepperGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b4d785"/><stop offset="1" stop-color="#38774a"/></linearGradient>
-        </defs>
-        <path d="M145 55 C177 61 183 90 164 126 C143 169 91 193 38 179 C27 176 28 171 42 168 C90 156 108 124 111 91 C113 68 126 55 145 55Z" fill="url(#pepperRed)" stroke="#ff8c78" stroke-opacity=".55" stroke-width="1.5"/>
-        <path d="M126 74 C120 119 101 151 62 168" fill="none" stroke="#ffc0a5" stroke-width="6" stroke-linecap="round" opacity=".5"/>
-        <path d="M119 67 C113 51 129 43 144 47 C151 39 168 45 171 56 C180 62 176 76 164 76 C151 69 141 83 130 73Z" fill="url(#pepperGreen)"/>
-        <path d="M145 51 C144 37 151 24 164 20" fill="none" stroke="#a8cd76" stroke-width="10" stroke-linecap="round"/>
-      </svg>
-    </div>
-    <div class="ag-dot ag-dot-one"></div><div class="ag-dot ag-dot-two"></div>
-    <div class="ag-art-label">HORTIKULTURA / CABAI</div>
-  </div>
-</div>
-    """,
-    unsafe_allow_html=True
-)
+# Hero dalam iframe: SVG dan animasi CSS mandiri, tanpa aset eksternal.
+st.components.v1.html(r"""
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#fff;}
+.hero{height:282px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 88% 20%,#417b62 0%,transparent 55%),linear-gradient(115deg,#102f29,#215343 66%,#2b624e);border-radius:22px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;background-image:radial-gradient(#d7efcc 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 55%,#000);}
+.copy{flex:1;min-width:0;animation:appear .65s ease both;z-index:2;}
+.eyebrow{font-size:10px;letter-spacing:1.8px;font-weight:750;color:#d4e7c8;display:flex;align-items:center;gap:9px;}.eyebrow:before{content:"";width:7px;height:7px;background:#e4bb78;border-radius:50%;}
+h1{font-size:clamp(27px,4vw,43px);line-height:1.1;letter-spacing:-1.7px;font-weight:770;margin:13px 0 6px;}
+h2{font-size:clamp(15px,2vw,21px);font-weight:500;color:#e3eddc;margin:0;}
+p{font-size:13px;color:#d1e2d7;max-width:520px;line-height:1.55;margin:13px 0 17px;}
+.period{display:inline-flex;gap:9px;align-items:center;padding:8px 11px;font-size:10px;letter-spacing:.6px;background:#ffffff10;border:1px solid #ffffff25;border-radius:7px;color:#e0ebdd;}.period b{color:#fff;letter-spacing:0;font-size:12px;}
+.art{width:36%;max-width:320px;height:235px;flex:none;position:relative;display:grid;place-items:center;}
+.orbit{width:225px;height:225px;border:1px solid #e1efd52b;border-radius:50%;position:absolute;}.orbit.two{width:285px;height:285px;border-style:dashed;animation:spin 38s linear infinite;}
+.glass{width:185px;height:185px;display:grid;place-items:center;background:linear-gradient(145deg,#ffffff20,#ffffff05);border:1px solid #ffffff35;border-radius:36px;box-shadow:0 16px 35px #09261e55;transform:rotate(-8deg);}
+.pepper{width:180px;height:180px;filter:drop-shadow(0 12px 8px #10291c77);animation:float 5s ease-in-out infinite;}
+.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:#e8c283;box-shadow:0 0 12px #e8c283;animation:pulse 3.4s ease-in-out infinite;}.s1{top:18px;right:18%;}.s2{bottom:28px;left:10%;animation-delay:1.2s;}
+.art-label{position:absolute;bottom:0;font-size:9px;letter-spacing:1.6px;color:#d1e2d2;}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{0%,100%{transform:translateY(0) rotate(6deg)}50%{transform:translateY(-9px) rotate(11deg)}}@keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
+@media(max-width:700px){.hero{padding:23px;}.art{width:30%;}.glass{width:132px;height:132px;border-radius:25px;}.pepper{width:125px;height:125px;}.orbit{width:160px;height:160px;}.orbit.two{width:200px;height:200px;}.art-label{display:none;}}
+@media(max-width:480px){.hero{padding:18px;gap:0;align-items:flex-start;}.copy{padding-top:7px;}h1{font-size:29px;max-width:95%;}h2{font-size:16px;}p{font-size:12px;max-width:85%;}.eyebrow{font-size:8px;letter-spacing:.8px;}.art{position:absolute;right:-35px;bottom:-32px;width:140px;height:145px;opacity:.65;z-index:-1;}.glass{width:105px;height:105px;}.pepper{width:102px;height:102px;}.orbit{width:130px;height:130px;}.orbit.two{width:175px;height:175px;}}
+@media(prefers-reduced-motion:reduce){*{animation:none !important;}}
+</style></head><body><section class="hero"><div class="copy"><div class="eyebrow">PUSAT INFORMASI PERTANIAN</div><h1>Dashboard<br>Produksi Cabai</h1><h2>Kabupaten Simalungun</h2><p>Informasi produksi, luas panen, dan produktivitas cabai untuk mendukung analisis pertanian daerah.</p><div class="period">PERIODE DATA <b>2021–2025</b></div></div>
+<div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit two"></div><div class="glass"><svg class="pepper" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9977"/><stop offset=".37" stop-color="#e84e42"/><stop offset="1" stop-color="#9c252e"/></linearGradient><linearGradient id="green"><stop stop-color="#c3df8d"/><stop offset="1" stop-color="#4a804c"/></linearGradient></defs><path d="M145 55 C177 61 183 90 164 126 C143 169 91 193 38 179 C27 176 28 171 42 168 C90 156 108 124 111 91 C113 68 126 55 145 55Z" fill="url(#red)" stroke="#ffb392" stroke-opacity=".4" stroke-width="1.5"/><path d="M126 74 C120 119 101 151 62 168" fill="none" stroke="#ffbda2" stroke-width="6" stroke-linecap="round" opacity=".5"/><path d="M119 67 C113 51 129 43 144 47 C151 39 168 45 171 56 C180 62 176 76 164 76 C151 69 141 83 130 73Z" fill="url(#green)"/><path d="M145 51 C144 37 151 24 164 20" fill="none" stroke="#b2d082" stroke-width="10" stroke-linecap="round"/></svg></div><span class="spark s1"></span><span class="spark s2"></span><div class="art-label">HORTIKULTURA · SIMALUNGUN</div></div></section></body></html>
+""", height=290, scrolling=False)
 
 # KONEKSI DATABASE NEON
 @st.cache_data(ttl=300)
@@ -559,7 +175,7 @@ except Exception as e:
 # FILTER DATA
 # =========================================
 
-st.sidebar.markdown("### 🎛️ FILTER DATA")
+st.sidebar.markdown('<div class="nav-heading">FILTER DATA</div>', unsafe_allow_html=True)
 
 st.sidebar.caption(
     "Atur periode dan komoditas untuk menyesuaikan analisis."
@@ -610,61 +226,19 @@ st.caption(
     "periode dan komoditas yang dipilih."
 )
 
-# MEMBUAT TIGA KOLOM STATISTIK
-kpi1, kpi2, kpi3 = st.columns(
-    3,
-    gap="large"
+# KPI visual: nilai mengikuti filter; format angka Indonesia.
+def format_id(value, decimals=0):
+    return f"{value:,.{decimals}f}".replace(",", "_").replace(".", ",").replace("_", ".")
+
+st.markdown(
+    f'<div class="filter-summary">Periode terpilih: <b>{html.escape(", ".join(map(str, tahun)))}</b> &nbsp; · &nbsp; {len(komoditas)} komoditas</div>',
+    unsafe_allow_html=True,
 )
-
-# -----------------------------------------
-# KARTU 1: TOTAL PRODUKSI
-# -----------------------------------------
-
-with kpi1:
-
-    st.metric(
-        label="🌶️ TOTAL PRODUKSI",
-        value=f"{total_produksi:,.0f} Ton",
-        help="Akumulasi seluruh produksi cabai berdasarkan filter."
-    )
-
-    st.caption(
-        "Total hasil produksi seluruh komoditas terpilih."
-    )
-
-
-# -----------------------------------------
-# KARTU 2: TOTAL LUAS PANEN
-# -----------------------------------------
-
-with kpi2:
-
-    st.metric(
-        label="🌾 TOTAL LUAS PANEN",
-        value=f"{total_luas:,.0f} Ha",
-        help="Akumulasi luas panen berdasarkan filter."
-    )
-
-    st.caption(
-        "Total luas panen seluruh komoditas terpilih."
-    )
-
-
-# -----------------------------------------
-# KARTU 3: PRODUKTIVITAS
-# -----------------------------------------
-
-with kpi3:
-
-    st.metric(
-        label="📊 PRODUKTIVITAS TERTIMBANG",
-        value=f"{produktivitas:,.2f} Ton/Ha",
-        help="Total produksi dibagi total luas panen."
-    )
-
-    st.caption(
-        "Rasio produksi terhadap luas panen."
-    )
+st.markdown(f"""<div class="kpi-grid">
+<div class="kpi-card red"><div class="kpi-top"><span class="kpi-label">Total produksi</span><span class="kpi-symbol" aria-hidden="true">↗</span></div><div class="kpi-value">{format_id(total_produksi)} <span class="kpi-unit">ton</span></div><div class="kpi-note">Akumulasi produksi komoditas terpilih.</div></div>
+<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Luas panen</span><span class="kpi-symbol" aria-hidden="true">▧</span></div><div class="kpi-value">{format_id(total_luas)} <span class="kpi-unit">ha</span></div><div class="kpi-note">Akumulasi luas panen periode terpilih.</div></div>
+<div class="kpi-card gold"><div class="kpi-top"><span class="kpi-label">Produktivitas tertimbang</span><span class="kpi-symbol" aria-hidden="true">≈</span></div><div class="kpi-value">{format_id(produktivitas, 2)} <span class="kpi-unit">ton/ha</span></div><div class="kpi-note">Total produksi dibagi total luas panen.</div></div>
+</div>""", unsafe_allow_html=True)
 
 st.divider()
 
@@ -703,7 +277,7 @@ produksi["nama_bulan"] = produksi["bulan"].map(bulan_nama)
 # =========================================
 
 fig1 = px.line(
-    produksi,
+    produksi.assign(tahun=produksi["tahun"].astype(str)),
     x="nama_bulan",
     y="produksi_ton",
     color="tahun",
@@ -713,13 +287,7 @@ fig1 = px.line(
         "nama_bulan": urutan_bulan
     },
 
-    color_discrete_sequence=[
-        "#28664f",
-        "#b44446",
-        "#c38b34",
-        "#426d9c",
-        "#806298"
-    ],
+    color_discrete_map={"2021": "#216653", "2022": "#bd473e", "2023": "#aa7b2b", "2024": "#4a7895", "2025": "#81719b"},
 
     labels={
         "nama_bulan": "Bulan",
@@ -760,9 +328,9 @@ fig1.update_layout(
     plot_bgcolor="#FFFFFF",
 
     font=dict(
-        family="Arial, sans-serif",
+        family="Inter, Segoe UI, Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#365348"
     ),
 
     hovermode="x unified",
@@ -788,13 +356,13 @@ fig1.update_layout(
         categoryorder="array",
         categoryarray=urutan_bulan,
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#dce6dd"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#e9eee8",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -838,11 +406,11 @@ fig2 = px.bar(
     text="produksi_ton",
 
     color_discrete_map={
-        "2021": "#28664f",
-        "2022": "#b44446",
-        "2023": "#c38b34",
-        "2024": "#426d9c",
-        "2025": "#806298"
+        "2021": "#216653",
+        "2022": "#bd473e",
+        "2023": "#aa7b2b",
+        "2024": "#4a7895",
+        "2025": "#81719b"
     },
 
     labels={
@@ -883,9 +451,9 @@ fig2.update_layout(
     plot_bgcolor="#FFFFFF",
 
     font=dict(
-        family="Arial, sans-serif",
+        family="Inter, Segoe UI, Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#365348"
     ),
 
     showlegend=False,
@@ -903,13 +471,13 @@ fig2.update_layout(
         title="Tahun Produksi",
         type="category",
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#dce6dd"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#e9eee8",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -964,9 +532,9 @@ fig3 = px.bar(
     },
 
     color_discrete_map={
-        "Cabai Besar": "#176B4D",
-        "Cabai Keriting": "#E0B04C",
-        "Cabai Rawit": "#4E79A7"
+        "Cabai Besar": "#bd473e",
+        "Cabai Keriting": "#aa7b2b",
+        "Cabai Rawit": "#216653"
     },
 
     labels={
@@ -1004,9 +572,9 @@ fig3.update_layout(
     plot_bgcolor="#FFFFFF",
 
     font=dict(
-        family="Arial, sans-serif",
+        family="Inter, Segoe UI, Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#365348"
     ),
 
     hovermode="closest",
@@ -1035,13 +603,13 @@ fig3.update_layout(
         title="Tahun Produksi",
         type="category",
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#dce6dd"
     ),
 
     yaxis=dict(
         title="Produksi (Ton)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#e9eee8",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -1080,7 +648,7 @@ luas["nama_bulan"] = luas["bulan"].map(bulan_nama)
 # =========================================
 
 fig4 = px.line(
-    luas,
+    luas.assign(tahun=luas["tahun"].astype(str)),
 
     x="nama_bulan",
     y="luas_panen_ha",
@@ -1093,13 +661,7 @@ fig4 = px.line(
         "nama_bulan": urutan_bulan
     },
 
-    color_discrete_sequence=[
-        "#28664f",
-        "#b44446",
-        "#c38b34",
-        "#426d9c",
-        "#806298"
-    ],
+    color_discrete_map={"2021": "#216653", "2022": "#bd473e", "2023": "#aa7b2b", "2024": "#4a7895", "2025": "#81719b"},
 
     labels={
         "nama_bulan": "Bulan",
@@ -1143,9 +705,9 @@ fig4.update_layout(
     plot_bgcolor="#FFFFFF",
 
     font=dict(
-        family="Arial, sans-serif",
+        family="Inter, Segoe UI, Arial, sans-serif",
         size=12,
-        color="#365344"
+        color="#365348"
     ),
 
     hovermode="x unified",
@@ -1171,13 +733,13 @@ fig4.update_layout(
         categoryorder="array",
         categoryarray=urutan_bulan,
         showgrid=False,
-        linecolor="#DCE8DF"
+        linecolor="#dce6dd"
     ),
 
     yaxis=dict(
         title="Luas Panen (Ha)",
         rangemode="tozero",
-        gridcolor="#E7EEE9",
+        gridcolor="#e9eee8",
         zeroline=False,
         tickformat=",.0f"
     )
@@ -1263,7 +825,7 @@ st.dataframe(
 
 # DOWNLOAD DATA
 st.download_button(
-    "Download Data CSV",
+    "Unduh data CSV",
     data=data[kolom].to_csv(
         index=False
     ).encode("utf-8-sig"),
@@ -1562,9 +1124,9 @@ else:
                     orientation="h",
 
                     color_discrete_map={
-                        "Meningkat": "#238B57",
-                        "Menurun": "#D95B55",
-                        "Stabil": "#D9A441"
+                        "Meningkat": "#23764e",
+                        "Menurun": "#bd473e",
+                        "Stabil": "#aa7b2b"
                     },
 
                     labels={
@@ -1599,9 +1161,9 @@ else:
                     plot_bgcolor="#FFFFFF",
 
                     font=dict(
-                        family="Arial, sans-serif",
+                        family="Inter, Segoe UI, Arial, sans-serif",
                         size=12,
-                        color="#365344"
+                        color="#365348"
                     ),
 
                     hovermode="closest",
@@ -1630,7 +1192,7 @@ else:
                     zeroline=True,
                     zerolinewidth=1.5,
                     zerolinecolor="#9BAFA2",
-                    gridcolor="#E7EEE9"
+                    gridcolor="#e9eee8"
                 )
 
                 # SUMBU Y
@@ -1824,9 +1386,9 @@ else:
             text="Label",
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#bd473e",
+                "Cabai Keriting": "#aa7b2b",
+                "Cabai Rawit": "#216653"
             },
 
             labels={
@@ -1868,9 +1430,9 @@ else:
             plot_bgcolor="#FFFFFF",
 
             font=dict(
-                family="Arial, sans-serif",
+                family="Inter, Segoe UI, Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#365348"
             ),
 
             showlegend=False,
@@ -1892,7 +1454,7 @@ else:
 
             rangemode="tozero",
 
-            gridcolor="#E7EEE9",
+            gridcolor="#e9eee8",
 
             zeroline=False,
 
@@ -2073,9 +1635,9 @@ else:
             color="komoditas",
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#bd473e",
+                "Cabai Keriting": "#aa7b2b",
+                "Cabai Rawit": "#216653"
             }
         )
 
@@ -2122,9 +1684,9 @@ else:
             plot_bgcolor="#FFFFFF",
 
             font=dict(
-                family="Arial, sans-serif",
+                family="Inter, Segoe UI, Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#365348"
             ),
 
             showlegend=True,
@@ -2156,7 +1718,7 @@ else:
                     showarrow=False,
                     font=dict(
                         size=15,
-                        color="#17452D"
+                        color="#18372f"
                     )
                 )
             ]
@@ -2481,9 +2043,9 @@ else:
             },
 
             color_discrete_map={
-                "Cabai Besar": "#176B4D",
-                "Cabai Keriting": "#E0B04C",
-                "Cabai Rawit": "#4E79A7"
+                "Cabai Besar": "#bd473e",
+                "Cabai Keriting": "#aa7b2b",
+                "Cabai Rawit": "#216653"
             },
 
             labels={
@@ -2527,9 +2089,9 @@ else:
             plot_bgcolor="#FFFFFF",
 
             font=dict(
-                family="Arial, sans-serif",
+                family="Inter, Segoe UI, Arial, sans-serif",
                 size=12,
-                color="#365344"
+                color="#365348"
             ),
 
             showlegend=False,
@@ -2548,14 +2110,14 @@ else:
         fig_lahan.update_xaxes(
             title="Jenis Komoditas",
             showgrid=False,
-            linecolor="#DCE8DF"
+            linecolor="#dce6dd"
         )
 
         # SUMBU Y
         fig_lahan.update_yaxes(
             title="Produktivitas (Ton/Ha)",
             rangemode="tozero",
-            gridcolor="#E7EEE9",
+            gridcolor="#e9eee8",
             zeroline=False,
             tickformat=".2f"
         )
@@ -2715,9 +2277,9 @@ else:
                 },
 
                 color_discrete_map={
-                    "Cabai Besar": "#176B4D",
-                    "Cabai Keriting": "#E0B04C",
-                    "Cabai Rawit": "#4E79A7"
+                    "Cabai Besar": "#bd473e",
+                    "Cabai Keriting": "#aa7b2b",
+                    "Cabai Rawit": "#216653"
                 },
 
                 labels={
@@ -2755,9 +2317,9 @@ else:
                 plot_bgcolor="#FFFFFF",
 
                 font=dict(
-                    family="Arial, sans-serif",
+                    family="Inter, Segoe UI, Arial, sans-serif",
                     size=12,
-                    color="#365344"
+                    color="#365348"
                 ),
 
                 hovermode="x unified",
@@ -2782,13 +2344,13 @@ else:
                     title="Tahun",
                     dtick=1,
                     showgrid=False,
-                    linecolor="#DCE8DF"
+                    linecolor="#dce6dd"
                 ),
 
                 yaxis=dict(
                     title="Produktivitas (Ton/Ha)",
                     rangemode="tozero",
-                    gridcolor="#E7EEE9",
+                    gridcolor="#e9eee8",
                     zeroline=False,
                     tickformat=".2f"
                 )
@@ -3309,6 +2871,7 @@ pdf_buffer.seek(0)
 
 st.divider()
 
+st.markdown('<div id="unduh-laporan"></div>', unsafe_allow_html=True)
 st.header("Unduh Laporan Penelitian")
 
 st.caption(
@@ -3326,7 +2889,7 @@ with col_pdf:
 
     with st.container(border=True):
 
-        st.markdown("### 📄 Laporan PDF")
+        st.markdown("### Laporan PDF")
 
         st.caption(
             "Laporan penelitian berisi ringkasan statistik, "
@@ -3334,7 +2897,7 @@ with col_pdf:
         )
 
         st.download_button(
-            label="Download Laporan PDF",
+            label="Unduh laporan PDF",
 
             data=pdf_buffer.getvalue(),
 
@@ -3353,7 +2916,7 @@ with col_excel:
 
     with st.container(border=True):
 
-        st.markdown("### 📊 Data Excel")
+        st.markdown("### Data Excel")
 
         st.caption(
             "Data produksi, ringkasan tahunan, dan "
@@ -3361,7 +2924,7 @@ with col_excel:
         )
 
         st.download_button(
-            label="Download Data Excel",
+            label="Unduh data Excel",
 
             data=excel_buffer.getvalue(),
 
@@ -3383,9 +2946,12 @@ with col_excel:
 # =================================================
 
 if st.sidebar.button(
-    "🔄 Muat Ulang Data",
+    "Muat ulang data",
     use_container_width=True
 ):
 
     st.cache_data.clear()
     st.rerun()
+
+
+st.markdown('<div style="margin-top:24px;border-top:1px solid #dde6db;padding-top:16px;color:#60736b;font-size:12px;">Simalungun Data Pertanian &nbsp;·&nbsp; Produksi cabai 2021–2025 &nbsp;·&nbsp; BPS / SPH-SBS</div>', unsafe_allow_html=True)
